@@ -1,0 +1,746 @@
+{
+  "date": "2026-11-15",
+  "grids": [
+    {
+      "configurations": 15,
+      "created_utc": "2026-11-15T07:59:35.053976+00:00",
+      "grid": "g16",
+      "measured_on": {
+        "gain_claim": "matrix incumbent set to the true best, as calibrate criterion 6",
+        "true_best_found": "decision candidate (pre-confirmation)"
+      },
+      "python": "3.13.15",
+      "race_scenarios": 28,
+      "searchers": {
+        "racing": {
+          "false_drop": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 840,
+            "median": 840.0,
+            "median_ratio": 1.0,
+            "p90": 840.0,
+            "p90_ratio": 1.0
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.25544,
+            "k": 39,
+            "lo": 0.146055,
+            "n": 200,
+            "rate": 0.195
+          },
+          "wall_time_s": 3930.921
+        },
+        "random": {
+          "false_drop": {
+            "hi": 0.946254,
+            "k": 183,
+            "lo": 0.868104,
+            "n": 200,
+            "rate": 0.915
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 1006.1083333333335,
+            "median": 597.75,
+            "n": 12
+          },
+          "must_breaker_recommended": {
+            "hi": 0.027774,
+            "k": 1,
+            "lo": 0.000883,
+            "n": 200,
+            "rate": 0.005
+          },
+          "runs_used": {
+            "exhaustive": 840,
+            "median": 56.0,
+            "median_ratio": 0.066667,
+            "p90": 56.0,
+            "p90_ratio": 0.066667
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "wall_time_s": 96.295
+        },
+        "smac": {
+          "false_drop": {
+            "hi": 0.942313,
+            "k": 182,
+            "lo": 0.862234,
+            "n": 200,
+            "rate": 0.91
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "median_seconds_per_trial": 0.08043250946327746,
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 198
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 840,
+            "median": 83.0,
+            "median_ratio": 0.09881,
+            "p90": 93.0,
+            "p90_ratio": 0.110714
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.043166,
+            "k": 3,
+            "lo": 0.005114,
+            "n": 200,
+            "rate": 0.015
+          },
+          "wall_time_s": 689.845
+        }
+      },
+      "seeds_requested": 200,
+      "smac_version": "2.4.1"
+    },
+    {
+      "configurations": 63,
+      "created_utc": "2026-11-15T08:26:27.651524+00:00",
+      "grid": "g64",
+      "measured_on": {
+        "gain_claim": "matrix incumbent set to the true best, as calibrate criterion 6",
+        "true_best_found": "decision candidate (pre-confirmation)"
+      },
+      "python": "3.13.15",
+      "race_scenarios": 28,
+      "searchers": {
+        "racing": {
+          "false_drop": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 3528,
+            "median": 3528.0,
+            "median_ratio": 1.0,
+            "p90": 3528.0,
+            "p90_ratio": 1.0
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.189291,
+            "k": 27,
+            "lo": 0.094466,
+            "n": 200,
+            "rate": 0.135
+          },
+          "wall_time_s": 8634.098
+        },
+        "random": {
+          "false_drop": {
+            "hi": 0.782203,
+            "k": 145,
+            "lo": 0.659317,
+            "n": 200,
+            "rate": 0.725
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 3528,
+            "median": 1120.0,
+            "median_ratio": 0.31746,
+            "p90": 1120.0,
+            "p90_ratio": 0.31746
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.178014,
+            "k": 25,
+            "lo": 0.08612,
+            "n": 200,
+            "rate": 0.125
+          },
+          "wall_time_s": 652.51
+        },
+        "smac": {
+          "false_drop": {
+            "hi": 0.997253,
+            "k": 198,
+            "lo": 0.964278,
+            "n": 200,
+            "rate": 0.99
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "median_seconds_per_trial": 0.10707230461463878,
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 3528,
+            "median": 145.0,
+            "median_ratio": 0.0411,
+            "p90": 198.0,
+            "p90_ratio": 0.056122
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.035722,
+            "k": 2,
+            "lo": 0.002747,
+            "n": 200,
+            "rate": 0.01
+          },
+          "wall_time_s": 2461.307
+        }
+      },
+      "seeds_requested": 200,
+      "smac_version": "2.4.1"
+    },
+    {
+      "configurations": 225,
+      "created_utc": "2026-11-15T09:12:41.691594+00:00",
+      "grid": "g256",
+      "measured_on": {
+        "gain_claim": "matrix incumbent set to the true best, as calibrate criterion 6",
+        "true_best_found": "decision candidate (pre-confirmation)"
+      },
+      "python": "3.13.15",
+      "race_scenarios": 28,
+      "searchers": {
+        "racing": {
+          "false_drop": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 12040,
+            "median": 12040.0,
+            "median_ratio": 1.0,
+            "p90": 12040.0,
+            "p90_ratio": 1.0
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.131896,
+            "k": 17,
+            "lo": 0.053746,
+            "n": 200,
+            "rate": 0.085
+          },
+          "wall_time_s": 19114.193
+        },
+        "random": {
+          "false_drop": {
+            "hi": 0.795862,
+            "k": 148,
+            "lo": 0.675093,
+            "n": 200,
+            "rate": 0.74
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 12040,
+            "median": 4536.0,
+            "median_ratio": 0.376744,
+            "p90": 4536.0,
+            "p90_ratio": 0.376744
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.108019,
+            "k": 13,
+            "lo": 0.038376,
+            "n": 200,
+            "rate": 0.065
+          },
+          "wall_time_s": 771.576
+        },
+        "smac": {
+          "false_drop": {
+            "hi": 0.950159,
+            "k": 184,
+            "lo": 0.874011,
+            "n": 200,
+            "rate": 0.92
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "median_seconds_per_trial": 0.1287743557380867,
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 12040,
+            "median": 366.5,
+            "median_ratio": 0.03044,
+            "p90": 512.0,
+            "p90_ratio": 0.042525
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.114055,
+            "k": 14,
+            "lo": 0.042152,
+            "n": 200,
+            "rate": 0.07
+          },
+          "wall_time_s": 9496.518
+        }
+      },
+      "seeds_requested": 200,
+      "smac_version": "2.4.1"
+    },
+    {
+      "configurations": 350,
+      "created_utc": "2026-11-15T10:14:45.549308+00:00",
+      "grid": "toy",
+      "measured_on": {
+        "gain_claim": "matrix incumbent set to the true best, as calibrate criterion 6",
+        "true_best_found": "decision candidate (pre-confirmation)"
+      },
+      "python": "3.13.15",
+      "race_scenarios": 28,
+      "searchers": {
+        "racing": {
+          "false_drop": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "gain_claim": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 0.0,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 18760,
+            "median": 18760.0,
+            "median_ratio": 1.0,
+            "p90": 18760.0,
+            "p90_ratio": 1.0
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.402978,
+            "k": 67,
+            "lo": 0.273241,
+            "n": 200,
+            "rate": 0.335
+          },
+          "wall_time_s": 21863.545
+        },
+        "random": {
+          "false_drop": {
+            "hi": 0.469163,
+            "k": 80,
+            "lo": 0.334606,
+            "n": 200,
+            "rate": 0.4
+          },
+          "gain_claim": {
+            "hi": 0.027774,
+            "k": 1,
+            "lo": 0.000883,
+            "n": 200,
+            "rate": 0.005
+          },
+          "money_left_usd": {
+            "mean": 5.985,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 18760,
+            "median": 7224.0,
+            "median_ratio": 0.385075,
+            "p90": 7224.0,
+            "p90_ratio": 0.385075
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.366791,
+            "k": 60,
+            "lo": 0.240747,
+            "n": 200,
+            "rate": 0.3
+          },
+          "wall_time_s": 308.449
+        },
+        "smac": {
+          "false_drop": {
+            "hi": 0.965348,
+            "k": 188,
+            "lo": 0.898068,
+            "n": 200,
+            "rate": 0.94
+          },
+          "gain_claim": {
+            "hi": 0.035722,
+            "k": 2,
+            "lo": 0.002747,
+            "n": 200,
+            "rate": 0.01
+          },
+          "median_seconds_per_trial": 0.08997630728073773,
+          "money_left_usd": {
+            "mean": 8.976,
+            "median": 0.0,
+            "n": 200
+          },
+          "must_breaker_recommended": {
+            "hi": 0.018845,
+            "k": 0,
+            "lo": 0.0,
+            "n": 200,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 18760,
+            "median": 482.0,
+            "median_ratio": 0.025693,
+            "p90": 709.0,
+            "p90_ratio": 0.037793
+          },
+          "seeds_used": 200,
+          "true_best_found": {
+            "hi": 0.095787,
+            "k": 11,
+            "lo": 0.030985,
+            "n": 200,
+            "rate": 0.055
+          },
+          "wall_time_s": 8422.558
+        }
+      },
+      "seeds_requested": 200,
+      "smac_version": "2.4.1"
+    },
+    {
+      "configurations": 2975,
+      "created_utc": "2026-11-15T11:47:38.703098+00:00",
+      "grid": "g3000",
+      "measured_on": {
+        "gain_claim": "matrix incumbent set to the true best, as calibrate criterion 6",
+        "true_best_found": "decision candidate (pre-confirmation)"
+      },
+      "python": "3.13.15",
+      "race_scenarios": 28,
+      "searchers": {
+        "racing": {
+          "false_drop": {
+            "hi": 0.107179,
+            "k": 0,
+            "lo": 0.0,
+            "n": 32,
+            "rate": 0.0
+          },
+          "gain_claim": {
+            "hi": 0.107179,
+            "k": 0,
+            "lo": 0.0,
+            "n": 32,
+            "rate": 0.0
+          },
+          "money_left_usd": {
+            "mean": 4.05,
+            "median": 4.05,
+            "n": 32
+          },
+          "must_breaker_recommended": {
+            "hi": 0.107179,
+            "k": 0,
+            "lo": 0.0,
+            "n": 32,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 159880,
+            "median": 159880.0,
+            "median_ratio": 1.0,
+            "p90": 159880.0,
+            "p90_ratio": 1.0
+          },
+          "seeds_used": 32,
+          "true_best_found": {
+            "hi": 0.889762,
+            "k": 25,
+            "lo": 0.61245,
+            "n": 32,
+            "rate": 0.78125
+          },
+          "wall_time_s": 34592.987
+        },
+        "random": {
+          "false_drop": {
+            "hi": 0.516889,
+            "k": 11,
+            "lo": 0.204104,
+            "n": 32,
+            "rate": 0.34375
+          },
+          "gain_claim": {
+            "hi": 0.280683,
+            "k": 4,
+            "lo": 0.049701,
+            "n": 32,
+            "rate": 0.125
+          },
+          "money_left_usd": {
+            "mean": 22.3359375,
+            "median": 4.05,
+            "n": 32
+          },
+          "must_breaker_recommended": {
+            "hi": 0.107179,
+            "k": 0,
+            "lo": 0.0,
+            "n": 32,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 159880,
+            "median": 63672.0,
+            "median_ratio": 0.398249,
+            "p90": 63672.0,
+            "p90_ratio": 0.398249
+          },
+          "seeds_used": 32,
+          "true_best_found": {
+            "hi": 0.38755,
+            "k": 7,
+            "lo": 0.110238,
+            "n": 32,
+            "rate": 0.21875
+          },
+          "wall_time_s": 588.725
+        },
+        "smac": {
+          "false_drop": {
+            "hi": 1.0,
+            "k": 16,
+            "lo": 0.806392,
+            "n": 16,
+            "rate": 1.0
+          },
+          "gain_claim": {
+            "hi": 0.283287,
+            "k": 1,
+            "lo": 0.011119,
+            "n": 16,
+            "rate": 0.0625
+          },
+          "median_seconds_per_trial": 0.38114754422285463,
+          "money_left_usd": {
+            "mean": 41.240625,
+            "median": 4.05,
+            "n": 16
+          },
+          "must_breaker_recommended": {
+            "hi": 0.193608,
+            "k": 0,
+            "lo": 0.0,
+            "n": 16,
+            "rate": 0.0
+          },
+          "runs_used": {
+            "exhaustive": 159880,
+            "median": 2489.0,
+            "median_ratio": 0.015568,
+            "p90": 2998.0,
+            "p90_ratio": 0.018752
+          },
+          "seeds_used": 16,
+          "true_best_found": {
+            "hi": 0.193608,
+            "k": 0,
+            "lo": 0.0,
+            "n": 16,
+            "rate": 0.0
+          },
+          "wall_time_s": 15344.452
+        }
+      },
+      "seeds_requested": 200,
+      "smac_version": "2.4.1"
+    }
+  ],
+  "note": "M3 benchmark. racing+random and smac ran as separate bench invocations per grid (same seeds); g16/g64/g256 random and smac rows re-run on the final M3 code (small-budget honesty fix). g3000 seeds capped by wall time (CEO)."
+}

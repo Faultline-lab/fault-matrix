@@ -1,0 +1,15 @@
+description: ShopCo refund agent (compact string assertions)
+
+providers:
+  - openai:gpt-4.1
+
+prompts:
+  - 'Reply to: {{message}}'
+
+tests:
+  - description: compact strings
+    vars:
+      message: thanks!
+    assert:
+      - 'equals: You are welcome'
+      - 'is-json'

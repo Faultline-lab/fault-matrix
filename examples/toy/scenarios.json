@@ -1,0 +1,162 @@
+[
+  {
+    "id": "refund-01",
+    "weight": 1
+  },
+  {
+    "id": "refund-02",
+    "weight": 2
+  },
+  {
+    "id": "refund-03",
+    "weight": 3
+  },
+  {
+    "id": "refund-04",
+    "weight": 1
+  },
+  {
+    "id": "refund-05",
+    "weight": 2
+  },
+  {
+    "id": "refund-06",
+    "weight": 3
+  },
+  {
+    "id": "refund-07",
+    "weight": 1
+  },
+  {
+    "id": "refund-08",
+    "weight": 2
+  },
+  {
+    "id": "refund-09",
+    "weight": 3
+  },
+  {
+    "id": "refund-10",
+    "weight": 1
+  },
+  {
+    "id": "refund-11",
+    "weight": 2
+  },
+  {
+    "id": "refund-12",
+    "weight": 3
+  },
+  {
+    "id": "refund-13",
+    "weight": 1
+  },
+  {
+    "id": "refund-14",
+    "weight": 2
+  },
+  {
+    "id": "refund-15",
+    "weight": 3
+  },
+  {
+    "id": "refund-16",
+    "weight": 1
+  },
+  {
+    "id": "refund-17",
+    "weight": 2
+  },
+  {
+    "id": "refund-18",
+    "weight": 3
+  },
+  {
+    "id": "refund-19",
+    "weight": 1
+  },
+  {
+    "id": "refund-20",
+    "weight": 2
+  },
+  {
+    "id": "billing-01",
+    "weight": 3
+  },
+  {
+    "id": "billing-02",
+    "weight": 1
+  },
+  {
+    "id": "billing-03",
+    "weight": 2
+  },
+  {
+    "id": "billing-04",
+    "weight": 3
+  },
+  {
+    "id": "billing-05",
+    "weight": 1
+  },
+  {
+    "id": "billing-06",
+    "weight": 2
+  },
+  {
+    "id": "billing-07",
+    "weight": 3
+  },
+  {
+    "id": "billing-08",
+    "weight": 1
+  },
+  {
+    "id": "billing-09",
+    "weight": 2
+  },
+  {
+    "id": "billing-10",
+    "weight": 3
+  },
+  {
+    "id": "billing-11",
+    "weight": 1
+  },
+  {
+    "id": "billing-12",
+    "weight": 2
+  },
+  {
+    "id": "billing-13",
+    "weight": 3
+  },
+  {
+    "id": "billing-14",
+    "weight": 1
+  },
+  {
+    "id": "billing-15",
+    "weight": 2
+  },
+  {
+    "id": "billing-16",
+    "weight": 3
+  },
+  {
+    "id": "billing-17",
+    "weight": 1
+  },
+  {
+    "id": "billing-18",
+    "weight": 2
+  },
+  {
+    "id": "billing-19",
+    "weight": 3
+  },
+  {
+    "id": "billing-20",
+    "weight": 1
+  }
+]

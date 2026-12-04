@@ -1,0 +1,33 @@
+[
+  {
+    "id": "bt-d-001",
+    "input": "What is the capital of France?",
+    "expected": "Paris",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    },
+    "tags": ["geo", "qa"]
+  },
+  {
+    "id": "bt-d-002",
+    "input": {
+      "query": "Translate hello to Spanish",
+      "context": "casual"
+    },
+    "expected": "Hola",
+    "metadata": {
+      "category": "translation"
+    },
+    "tags": ["es", "qa"]
+  },
+  {
+    "id": "bt-d-003",
+    "input": "Generate a creative startup name for AI observability",
+    "expected": null,
+    "metadata": {
+      "category": "brainstorming"
+    },
+    "tags": ["creative"]
+  }
+]

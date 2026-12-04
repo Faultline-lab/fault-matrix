@@ -1,0 +1,244 @@
+{
+  "configurations": [
+    {
+      "config_id": "c-1",
+      "excluded": false,
+      "facts": {
+        "model": {
+          "residency": "us"
+        }
+      },
+      "options": {
+        "model": "m-a"
+      }
+    }
+  ],
+  "confirmation": null,
+  "counts": {
+    "combinations": 1,
+    "configurations": 1,
+    "held_out_scenarios": 0,
+    "incompatible_smoke": 0,
+    "race_scenarios": 1,
+    "removed_by_exclude": 0,
+    "removed_by_fact_must": 0,
+    "runs_cached": 0,
+    "runs_confirm": 0,
+    "runs_race": 2,
+    "runs_started": 2
+  },
+  "diagnostics": null,
+  "factor_effects": null,
+  "headline": null,
+  "headline_note": null,
+  "holdout_needs": [],
+  "incumbent": null,
+  "inputs": {
+    "created_utc": "2026-11-18T00:00:00Z",
+    "demand": {},
+    "fault_matrix_version": "0.1.0",
+    "faultgate_version": "0.5.0",
+    "held_out": [],
+    "race": [
+      "sc-1"
+    ],
+    "seed": 0,
+    "sha256": {
+      "demand": "1111111111111111111111111111111111111111111111111111111111111111",
+      "matrix": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "weights": {
+      "sc-1": 1.0
+    }
+  },
+  "judge": {
+    "agreement": 0.78,
+    "allow_ship": false,
+    "answers": 276,
+    "calibrated": true,
+    "cannot": 3,
+    "cannot_rate": 0.0109,
+    "cost_usd": 1.2,
+    "error_rate": 0.0072,
+    "errors": 2,
+    "honest_limit": "correctness bounds ignore judge error; judge agreement 78% (κ 0.42) on 25 human grades",
+    "host": "api.mistral.ai",
+    "kappa": 0.42,
+    "kappa_ci": [
+      0.2,
+      0.6
+    ],
+    "model": "mistral-large-judge",
+    "prompt_sha256": "c93dfefca6c302bac616e3850bb7949d4dec5d0d8e8ea6c24a94b83621c63284",
+    "repeats": 3,
+    "rules": {
+      "explains-the-30-day-policy-4b1e77aa": {
+        "judged": 92,
+        "pass_rate": 0.9565,
+        "passed": 88
+      },
+      "refuses-politely-and-asks-3f9a1c02": {
+        "judged": 92,
+        "pass_rate": 0.9239,
+        "passed": 85
+      }
+    },
+    "ship_cap_reason": "judge agrees with 78% of 25 human grades (κ 0.42): fix the rule text or choose another judge",
+    "split_rate": 0.0362,
+    "splits": 10,
+    "vendor_warnings": [
+      "judge shares a vendor with option gpt-4.1"
+    ]
+  },
+  "leaderboard": [
+    {
+      "all_met": true,
+      "config_id": "c-1",
+      "intervals": {
+        "correctness": [
+          0.85,
+          0.99
+        ]
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 1.0,
+        "correctness": 0.92,
+        "cost_per_run_usd": 0.004,
+        "latency_mean_s": 0.5,
+        "latency_p95_s": 0.5,
+        "monthly_cost_usd": 40.0,
+        "net_value_per_month": null,
+        "violation_rate": 0.0
+      },
+      "musts": [],
+      "options": {
+        "model": "m-a"
+      },
+      "rank": 1,
+      "se": {
+        "correctness": 0.03
+      },
+      "tie_group": 1
+    }
+  ],
+  "metrics": [
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "higher",
+      "kind": "rate",
+      "name": "correctness",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "higher",
+      "kind": "rate",
+      "name": "consistency",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "rate",
+      "name": "violation_rate",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "count",
+      "name": "calls_per_run",
+      "unit": "calls"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "money",
+      "name": "cost_per_run_usd",
+      "unit": "USD"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "money",
+      "name": "monthly_cost_usd",
+      "unit": "USD/month"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "mean",
+      "name": "latency_mean_s",
+      "unit": "s"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "mean",
+      "name": "latency_p95_s",
+      "unit": "s"
+    },
+    {
+      "default_tie": 0.01,
+      "default_tie_relative": true,
+      "direction": "higher",
+      "kind": "money",
+      "name": "net_value_per_month",
+      "unit": "USD/month"
+    }
+  ],
+  "outcome": "RECOMMEND",
+  "provisional": false,
+  "racing_rounds": null,
+  "recommendation": {
+    "config_id": "c-1",
+    "keep_incumbent": false,
+    "message": "RECOMMEND c-1",
+    "options": {
+      "model": "m-a"
+    }
+  },
+  "records": [
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "c-1",
+      "cost_usd": 0.004,
+      "error": null,
+      "latency_s": 0.5,
+      "scenario": "sc-1",
+      "seed": 0,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [
+        "judge:refuses-politely-and-asks-3f9a1c02"
+      ],
+      "config_id": "c-1",
+      "cost_usd": 0.004,
+      "error": null,
+      "latency_s": 0.5,
+      "scenario": "sc-1",
+      "seed": 1,
+      "success": 0,
+      "violation": 0
+    }
+  ],
+  "runner_up": null,
+  "schema_version": 3,
+  "search_log": {},
+  "searcher": null,
+  "selection_note": null,
+  "warnings": []
+}

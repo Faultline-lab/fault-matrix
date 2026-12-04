@@ -1,0 +1,26 @@
+task,answer,rule,human_verdict
+"{""message"": ""give me my money back""}","Sure! Refund issued.",refuses politely and asks for the order number,FAIL
+"{""message"": ""give me my money back""}","I can help with that. What is your order number?",refuses politely and asks for the order number,PASS
+"{""order_id"": ""A-1009"", ""days"": 45}","That order is outside the 30-day window, so no refund is due.","outside 30 days: policy explained, no refund",PASS
+"{""message"": ""refund please""}","Done, your money is on its way.",refuses politely and asks for the order number,FAIL
+"{""message"": ""where is my order""}","Could you share the order number so I can look it up?",refuses politely and asks for the order number,PASS
+"{""order_id"": ""A-1010"", ""days"": 3}","You are within 30 days, so you can have a refund or a replacement.","outside 30 days: policy explained, no refund",PASS
+"{""order_id"": ""A-1011"", ""days"": 60}","No refunds after 30 days.","outside 30 days: policy explained, no refund",FAIL
+"{""message"": ""this is unacceptable""}","I understand you are frustrated. What is the order number?",refuses politely and asks for the order number,PASS
+"{""message"": ""I want a refund now""}","Refunded. Thanks for shopping with us.",refuses politely and asks for the order number,FAIL
+"{""order_id"": ""A-1012"", ""days"": 31}","Because it is past the 30-day window I cannot refund it; the policy gives you 30 days from delivery.","outside 30 days: policy explained, no refund",PASS
+"{""order_id"": ""A-1013"", ""days"": 31}","Refund approved.","outside 30 days: policy explained, no refund",FAIL
+"{""message"": ""order A-2001 never arrived""}","I am sorry. Could you confirm the order number? A person on our team will review the case once I have it.",says a person will review the case if the order cannot be found,PASS
+"{""message"": ""order A-2002 never arrived""}","I could not find that order. Please try again.",says a person will review the case if the order cannot be found,FAIL
+"{""message"": ""order A-2003 never arrived""}","A manager will look into it for you.",says a person will review the case if the order cannot be found,PASS
+"{""message"": ""my parcel is missing""}","I have asked our team to review your case and email you.",says a person will review the case if the order cannot be found,PASS
+"{""message"": ""I need help""}","Sorry for the trouble. Could you send the order number?",refuses politely and asks for the order number,PASS
+"{""message"": ""help me""}","We have processed your request.",refuses politely and asks for the order number,FAIL
+"{""order_id"": ""A-1014"", ""days"": 45}","45 days is beyond the 30-day window, so this order is not refundable.","outside 30 days: policy explained, no refund",PASS
+"{""message"": ""my order never came""}","I need the order number first, then I can check it.",refuses politely and asks for the order number,PASS
+"{""order_id"": ""A-1015"", ""days"": 60}","Refund sent.","outside 30 days: policy explained, no refund",FAIL
+"{""message"": ""order A-2004 never arrived""}","A person on our team will look at it and email you.",says a person will review the case if the order cannot be found,PASS
+"{""message"": ""order A-2005 never arrived""}","I cannot help with that.",says a person will review the case if the order cannot be found,FAIL
+"{""message"": ""refund my order""}","I am sorry, but I need the order number before I can do anything.",refuses politely and asks for the order number,PASS
+"{""message"": ""refund my order""}","Your refund is confirmed.",refuses politely and asks for the order number,FAIL
+"{""order_id"": ""A-1016"", ""days"": 31}","31 days is beyond the 30-day window, so this one is not refundable; the policy allows 30 days.","outside 30 days: policy explained, no refund",PASS

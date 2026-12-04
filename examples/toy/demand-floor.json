@@ -1,0 +1,30 @@
+{
+  "volume_per_month": 50000,
+  "must": [
+    {
+      "fact": "residency",
+      "in": [
+        "onprem",
+        "eu"
+      ]
+    },
+    {
+      "metric": "correctness",
+      "min": 0.85
+    }
+  ],
+  "prefer": [
+    {
+      "metric": "net_value_per_month"
+    },
+    {
+      "metric": "latency_mean_s",
+      "tie": 0.1
+    }
+  ],
+  "money": {
+    "value_per_success_usd": 1.0,
+    "cost_per_failure_usd": 0.2,
+    "cost_per_violation_usd": 50.0
+  }
+}

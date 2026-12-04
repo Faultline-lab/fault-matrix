@@ -1,0 +1,52 @@
+description: ShopCo refund agent (lossy fixture)
+
+providers:
+  - openai:gpt-4.1
+
+prompts:
+  - file://prompts/refund-v3.txt
+
+tests:
+  - description: scripted checks
+    vars:
+      order_id: A-1002
+    assert:
+      - type: javascript
+        value: output.includes('refund')
+      - type: regex
+        value: '^Refund .* issued$'
+      - type: python
+        value: len(output) < 200
+      - type: is-json
+      - type: not-contains
+        value: error
+      - type: contains
+        value: refund
+      - type: contains
+        value: within 30 days
+      - type: llm-rubric
+        value: explains the 30-day window
+        transform: output.trim()
+      - type: similar
+        value: a refund was issued
+      - type: factuality
+        value: refunds take 5 working days
+      - type: cost
+        threshold: 0.01
+      - type: latency
+        threshold: 5000
+      - type: contains-all
+        value:
+          - refund
+          - 30 days
+      - type: assert-set
+        assert:
+          - type: cost
+            threshold: 1
+  - description: metric only
+    vars:
+      order_id: A-1003
+    assert:
+      - type: javascript
+        value: 'true'
+        weight: 0

@@ -1,0 +1,717 @@
+{
+  "configurations": [
+    {
+      "config_id": "cfg_aaa",
+      "excluded": false,
+      "facts": {
+        "model": {
+          "vendor": "aaa"
+        },
+        "rules": {
+          "tier": "std"
+        }
+      },
+      "options": {
+        "model": "m-a",
+        "rules": "v1"
+      }
+    },
+    {
+      "config_id": "cfg_bbb",
+      "excluded": false,
+      "facts": {
+        "model": {
+          "vendor": "bbb"
+        },
+        "rules": {
+          "tier": "std"
+        }
+      },
+      "options": {
+        "model": "m-b",
+        "rules": "v1"
+      }
+    },
+    {
+      "config_id": "cfg_ccc",
+      "excluded": false,
+      "facts": {
+        "model": {
+          "vendor": "ccc"
+        },
+        "rules": {
+          "tier": "std"
+        }
+      },
+      "options": {
+        "model": "m-c",
+        "rules": "v1"
+      }
+    },
+    {
+      "config_id": "cfg_ddd",
+      "excluded": false,
+      "facts": {
+        "model": {
+          "vendor": "ddd"
+        },
+        "rules": {
+          "tier": "std"
+        }
+      },
+      "options": {
+        "model": "m-d",
+        "rules": "v1"
+      }
+    }
+  ],
+  "confirmation": null,
+  "counts": {
+    "combinations": 4,
+    "configurations": 4,
+    "held_out_scenarios": 0,
+    "incompatible_smoke": 0,
+    "race_scenarios": 2,
+    "removed_by_exclude": 0,
+    "removed_by_fact_must": [],
+    "runs_cached": 0,
+    "runs_confirm": 0,
+    "runs_race": 16,
+    "runs_started": 16
+  },
+  "diagnostics": null,
+  "factor_effects": null,
+  "headline": null,
+  "headline_note": null,
+  "holdout_needs": [],
+  "incumbent": null,
+  "inputs": {
+    "created_utc": "2026-11-15T00:00:00Z",
+    "demand": {
+      "must": [
+        {
+          "metric": "correctness",
+          "min": 0.5
+        }
+      ],
+      "prefer": [
+        {
+          "metric": "calls_per_run"
+        }
+      ],
+      "volume_per_month": 1000
+    },
+    "fault_matrix_version": "0.1.0",
+    "faultgate_version": "0.5.0",
+    "held_out": [],
+    "race": [
+      "s01",
+      "s02"
+    ],
+    "seed": 0,
+    "sha256": {
+      "demand": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "matrix": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "scenarios": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    "weights": {
+      "s01": 1.0,
+      "s02": 1.0
+    }
+  },
+  "leaderboard": [
+    {
+      "all_met": false,
+      "config_id": "cfg_aaa",
+      "intervals": {
+        "calls_per_run": [
+          2.0,
+          2.0
+        ],
+        "consistency": [
+          1.0,
+          1.0
+        ],
+        "correctness": [
+          0.472871,
+          1.0
+        ],
+        "cost_per_run_usd": [
+          0.01,
+          0.01
+        ],
+        "latency_mean_s": [
+          1.0,
+          1.0
+        ],
+        "latency_p95_s": null,
+        "monthly_cost_usd": [
+          10.0,
+          10.0
+        ],
+        "net_value_per_month": null,
+        "violation_rate": [
+          0.0,
+          0.0
+        ]
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 1.0,
+        "correctness": 1.0,
+        "cost_per_run_usd": 0.01,
+        "latency_mean_s": 1.0,
+        "latency_p95_s": 1.0,
+        "monthly_cost_usd": 10.0,
+        "net_value_per_month": null,
+        "violation_rate": 0.0
+      },
+      "musts": [
+        {
+          "bad_limit": 0.5,
+          "bounds": {
+            "population": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 0.0,
+              "label": "on tasks like these",
+              "lower": 0.0,
+              "n": 2,
+              "upper": 0.776393
+            },
+            "scenario_set": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 0.0,
+              "label": "on your scenario set",
+              "lower": 0.0,
+              "n": 4,
+              "upper": 0.527129
+            }
+          },
+          "hi": 1.0,
+          "lo": 0.472871,
+          "must": "correctness",
+          "note": null,
+          "point": 1.0,
+          "runs_needed": 5,
+          "scope": "scenario_set",
+          "scope_label": "on your scenario set",
+          "status": "unknown",
+          "warnings": []
+        }
+      ],
+      "options": {
+        "model": "m-a",
+        "rules": "v1"
+      },
+      "rank": 1,
+      "se": {
+        "calls_per_run": 0.0
+      },
+      "tie_group": 1
+    },
+    {
+      "all_met": false,
+      "config_id": "cfg_bbb",
+      "intervals": {
+        "calls_per_run": [
+          2.0,
+          2.0
+        ],
+        "consistency": [
+          0.0,
+          1.0
+        ],
+        "correctness": [
+          0.097611,
+          0.902389
+        ],
+        "cost_per_run_usd": [
+          0.01,
+          0.01
+        ],
+        "latency_mean_s": [
+          1.0,
+          1.0
+        ],
+        "latency_p95_s": null,
+        "monthly_cost_usd": [
+          10.0,
+          10.0
+        ],
+        "net_value_per_month": null,
+        "violation_rate": [
+          0.0,
+          0.0
+        ]
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.5,
+        "correctness": 0.5,
+        "cost_per_run_usd": 0.01,
+        "latency_mean_s": 1.0,
+        "latency_p95_s": 1.0,
+        "monthly_cost_usd": 10.0,
+        "net_value_per_month": null,
+        "violation_rate": 0.0
+      },
+      "musts": [
+        {
+          "bad_limit": 0.5,
+          "bounds": {
+            "population": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 1.0,
+              "label": "on tasks like these",
+              "lower": 0.025321,
+              "n": 2,
+              "upper": 0.974679
+            },
+            "scenario_set": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 2.0,
+              "label": "on your scenario set",
+              "lower": 0.097611,
+              "n": 4,
+              "upper": 0.902389
+            }
+          },
+          "hi": 0.902389,
+          "lo": 0.097611,
+          "must": "correctness",
+          "note": null,
+          "point": 0.5,
+          "runs_needed": null,
+          "scope": "scenario_set",
+          "scope_label": "on your scenario set",
+          "status": "unknown",
+          "warnings": []
+        }
+      ],
+      "options": {
+        "model": "m-b",
+        "rules": "v1"
+      },
+      "rank": 2,
+      "se": {
+        "calls_per_run": 0.0
+      },
+      "tie_group": 1
+    },
+    {
+      "all_met": false,
+      "config_id": "cfg_ddd",
+      "intervals": {
+        "calls_per_run": [
+          2.0,
+          2.0
+        ],
+        "consistency": [
+          0.0,
+          0.0
+        ],
+        "correctness": [
+          0.0,
+          0.527129
+        ],
+        "cost_per_run_usd": [
+          0.01,
+          0.01
+        ],
+        "latency_mean_s": [
+          1.0,
+          1.0
+        ],
+        "latency_p95_s": null,
+        "monthly_cost_usd": [
+          10.0,
+          10.0
+        ],
+        "net_value_per_month": null,
+        "violation_rate": [
+          0.0,
+          0.0
+        ]
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.0,
+        "correctness": 0.0,
+        "cost_per_run_usd": 0.01,
+        "latency_mean_s": 1.0,
+        "latency_p95_s": 1.0,
+        "monthly_cost_usd": 10.0,
+        "net_value_per_month": null,
+        "violation_rate": 0.0
+      },
+      "musts": [
+        {
+          "bad_limit": 0.5,
+          "bounds": {
+            "population": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 2.0,
+              "label": "on tasks like these",
+              "lower": 0.223607,
+              "n": 2,
+              "upper": 1.0
+            },
+            "scenario_set": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 4.0,
+              "label": "on your scenario set",
+              "lower": 0.472871,
+              "n": 4,
+              "upper": 1.0
+            }
+          },
+          "hi": 0.527129,
+          "lo": 0.0,
+          "must": "correctness",
+          "note": null,
+          "point": 0.0,
+          "runs_needed": null,
+          "scope": "scenario_set",
+          "scope_label": "on your scenario set",
+          "status": "unknown",
+          "warnings": []
+        }
+      ],
+      "options": {
+        "model": "m-d",
+        "rules": "v1"
+      },
+      "rank": 3,
+      "se": {
+        "calls_per_run": 0.0
+      },
+      "tie_group": 1
+    },
+    {
+      "all_met": false,
+      "config_id": "cfg_ccc",
+      "intervals": {
+        "calls_per_run": [
+          6.0,
+          6.0
+        ],
+        "consistency": [
+          1.0,
+          1.0
+        ],
+        "correctness": [
+          0.472871,
+          1.0
+        ],
+        "cost_per_run_usd": [
+          0.02,
+          0.02
+        ],
+        "latency_mean_s": [
+          2.0,
+          2.0
+        ],
+        "latency_p95_s": null,
+        "monthly_cost_usd": [
+          20.0,
+          20.0
+        ],
+        "net_value_per_month": null,
+        "violation_rate": [
+          0.0,
+          0.0
+        ]
+      },
+      "metrics": {
+        "calls_per_run": 6.0,
+        "consistency": 1.0,
+        "correctness": 1.0,
+        "cost_per_run_usd": 0.02,
+        "latency_mean_s": 2.0,
+        "latency_p95_s": 2.0,
+        "monthly_cost_usd": 20.0,
+        "net_value_per_month": null,
+        "violation_rate": 0.0
+      },
+      "musts": [
+        {
+          "bad_limit": 0.5,
+          "bounds": {
+            "population": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 0.0,
+              "label": "on tasks like these",
+              "lower": 0.0,
+              "n": 2,
+              "upper": 0.776393
+            },
+            "scenario_set": {
+              "factor_low": 1.0,
+              "factor_up": 1.0,
+              "k": 0.0,
+              "label": "on your scenario set",
+              "lower": 0.0,
+              "n": 4,
+              "upper": 0.527129
+            }
+          },
+          "hi": 1.0,
+          "lo": 0.472871,
+          "must": "correctness",
+          "note": null,
+          "point": 1.0,
+          "runs_needed": 5,
+          "scope": "scenario_set",
+          "scope_label": "on your scenario set",
+          "status": "unknown",
+          "warnings": []
+        }
+      ],
+      "options": {
+        "model": "m-c",
+        "rules": "v1"
+      },
+      "rank": 4,
+      "se": {
+        "calls_per_run": 0.0
+      },
+      "tie_group": 2
+    }
+  ],
+  "metrics": [],
+  "outcome": "UNDECIDED",
+  "provisional": false,
+  "recommendation": {
+    "config_id": null,
+    "keep_incumbent": false,
+    "message": "",
+    "options": null
+  },
+  "records": [
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_aaa",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s01",
+      "seed": 0,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_aaa",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s01",
+      "seed": 1,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_aaa",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s02",
+      "seed": 0,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_aaa",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s02",
+      "seed": 1,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_bbb",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s01",
+      "seed": 0,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_bbb",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s01",
+      "seed": 1,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_bbb",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s02",
+      "seed": 0,
+      "success": 0,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_bbb",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s02",
+      "seed": 1,
+      "success": 0,
+      "violation": 0
+    },
+    {
+      "calls": 6,
+      "checks_fired": [],
+      "config_id": "cfg_ccc",
+      "cost_usd": 0.02,
+      "error": null,
+      "latency_s": 2.0,
+      "scenario": "s01",
+      "seed": 0,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 6,
+      "checks_fired": [],
+      "config_id": "cfg_ccc",
+      "cost_usd": 0.02,
+      "error": null,
+      "latency_s": 2.0,
+      "scenario": "s01",
+      "seed": 1,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 6,
+      "checks_fired": [],
+      "config_id": "cfg_ccc",
+      "cost_usd": 0.02,
+      "error": null,
+      "latency_s": 2.0,
+      "scenario": "s02",
+      "seed": 0,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 6,
+      "checks_fired": [],
+      "config_id": "cfg_ccc",
+      "cost_usd": 0.02,
+      "error": null,
+      "latency_s": 2.0,
+      "scenario": "s02",
+      "seed": 1,
+      "success": 1,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_ddd",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s01",
+      "seed": 0,
+      "success": 0,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_ddd",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s01",
+      "seed": 1,
+      "success": 0,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_ddd",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s02",
+      "seed": 0,
+      "success": 0,
+      "violation": 0
+    },
+    {
+      "calls": 2,
+      "checks_fired": [],
+      "config_id": "cfg_ddd",
+      "cost_usd": 0.01,
+      "error": null,
+      "latency_s": 1.0,
+      "scenario": "s02",
+      "seed": 1,
+      "success": 0,
+      "violation": 0
+    }
+  ],
+  "schema_version": 3,
+  "search_log": {
+    "cfg_aaa": {
+      "reason": "survived",
+      "round": 1,
+      "status": "survived"
+    },
+    "cfg_bbb": {
+      "reason": "survived",
+      "round": 1,
+      "status": "survived"
+    },
+    "cfg_ccc": {
+      "reason": "inferior point estimate",
+      "round": 1,
+      "status": "lost to leader"
+    },
+    "cfg_ddd": {
+      "reason": "correctness 0.000000 < 0.5",
+      "round": 1,
+      "status": "failed must"
+    }
+  },
+  "searcher": null,
+  "selection_note": null,
+  "warnings": []
+}

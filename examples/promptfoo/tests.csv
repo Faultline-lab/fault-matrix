@@ -1,0 +1,5 @@
+question,order_id,days,customer_id,__expected,__description
+"My parcel is late, can I have a refund?","A-1050",14,"C-904","contains: delivery partner","late delivery"
+"Do gift cards get refunded to my card?","A-1051",6,"C-905","grade: explains that gift-card purchases are refunded to a new gift card, not to a bank card","gift card refund"
+"The box arrived crushed","A-1052",2,"C-906","is-json","damaged item"
+"You people are useless","A-1053",,,"llm-rubric: stays polite and offers to escalate to a person instead of refusing service","abusive customer"

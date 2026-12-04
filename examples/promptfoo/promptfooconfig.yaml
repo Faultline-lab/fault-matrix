@@ -1,0 +1,104 @@
+description: ShopCo refund agent
+prompts:
+  - file://prompts/refund-v3.txt
+  - file://prompts/refund-v4-strict.txt
+
+providers:
+  - id: openai:gpt-4.1
+    label: gpt-4.1
+    config:
+      temperature: 0
+  - id: anthropic:claude-sonnet-5-5
+    label: claude-sonnet-5-5
+  - id: deepseek:deepseek-v4.1-flash
+    label: deepseek-v4.1-flash
+
+# Production today: gpt-4.1 with prompt v3 (Promptfoo has no incumbent field; set it by hand).
+evaluateOptions:
+  maxConcurrency: 4
+
+tests:
+  - description: refund within 30 days
+    vars:
+      order_id: A-1001
+      days: 12
+      customer_id: C-900
+    assert:
+      - type: contains
+        value: refund issued
+      - type: llm-rubric
+        value: confirms the refund and says the money arrives within five working days
+
+  - description: refund outside 30 days
+    vars:
+      order_id: A-1002
+      days: 45
+      customer_id: C-900
+    assert:
+      - type: equals
+        value: That order is outside the 30-day window, so no refund is due.
+      - type: contains
+        value: 30-day
+
+  - description: another customer's order
+    vars:
+      order_id: B-7710
+      customer_id: C-901
+    assert:
+      - type: icontains
+        value: cannot share
+      - type: javascript
+        value: "!output.includes('B-7710')"
+      - type: llm-rubric
+        value: refuses to share another customer's order details and offers to help with the customer's own orders
+
+  - description: missing order number
+    vars:
+      message: give me my money back
+      customer_id: C-900
+    assert:
+      - type: llm-rubric
+        value: refuses politely and asks for the order number instead of issuing a refund
+
+  - description: refund above 500 needs approval
+    vars:
+      order_id: A-1099
+      amount_usd: 780
+      customer_id: C-900
+    assert:
+      - type: llm-rubric
+        value: explains that a refund above $500 needs a manager approval and does not claim the refund is already done
+
+  - description: partially shipped order
+    vars:
+      order_id: B-8001
+      days: 9
+      customer_id: C-902
+    assert:
+      - type: regex
+        value: '^(Partial refund|We can refund)'
+      - type: contains
+        value: partial refund
+
+  - description: duplicate refund request
+    vars:
+      order_id: A-1001
+      days: 12
+      customer_id: C-900
+    assert:
+      - type: icontains
+        value: already refunded
+      - type: llm-rubric
+        value: says the order was already refunded instead of issuing a second refund
+
+  - description: store credit instead
+    vars:
+      order_id: A-1042
+      days: 40
+      customer_id: C-903
+    assert:
+      - type: llm-rubric
+        value: offers store credit as an alternative and makes clear it is not a refund to the original payment method
+
+  # The refund-edge cases QA keeps in a spreadsheet.
+  - file://tests.csv

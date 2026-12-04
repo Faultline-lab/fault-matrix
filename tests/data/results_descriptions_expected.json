@@ -1,0 +1,325 @@
+{
+  "configurations": [
+    {
+      "config_id": "0123456789abcdef",
+      "excluded": false,
+      "facts": {
+        "model": {
+          "residency": "onprem"
+        }
+      },
+      "options": {
+        "model": "m0"
+      }
+    },
+    {
+      "config_id": "fedcba9876543210",
+      "excluded": true,
+      "facts": {
+        "model": {
+          "residency": "us"
+        }
+      },
+      "options": {
+        "model": "m1"
+      }
+    }
+  ],
+  "confirmation": {
+    "baseline": "cfg-0",
+    "candidate": "cfg-0",
+    "compare": {
+      "diff": {
+        "correctness": 0.05
+      }
+    },
+    "message": "Passed held-out confirmation",
+    "verdict": "SHIP"
+  },
+  "counts": {
+    "combinations": 100,
+    "configurations": 70,
+    "held_out_scenarios": 8,
+    "incompatible_smoke": 5,
+    "race_scenarios": 20,
+    "removed_by_exclude": 10,
+    "removed_by_fact_must": [
+      {
+        "factor": "model",
+        "option": "m2"
+      }
+    ],
+    "runs_cached": 12,
+    "runs_confirm": 48,
+    "runs_race": 200,
+    "runs_started": 248
+  },
+  "diagnostics": {
+    "pairs": 40,
+    "verdict": "stable"
+  },
+  "factor_effects": {
+    "factors": {
+      "model": {
+        "by_option": {
+          "m0": 0.82,
+          "m1": 0.9
+        },
+        "range": 0.08
+      }
+    },
+    "metric": "correctness",
+    "note": "indicative"
+  },
+  "headline": {
+    "correctness": {
+      "hi": 0.95,
+      "lo": 0.85,
+      "point": 0.9
+    },
+    "runs": 40
+  },
+  "headline_note": "held-out confirmation of the winner",
+  "holdout_needs": [
+    {
+      "metric": "correctness",
+      "runs_needed": 120
+    }
+  ],
+  "incumbent": {
+    "all_met": true,
+    "config_id": "cfg-0",
+    "intervals": {
+      "correctness": [
+        0.78,
+        0.86
+      ]
+    },
+    "metrics": {
+      "correctness": 0.82
+    },
+    "musts": [],
+    "options": {
+      "model": "m0"
+    },
+    "rank": 2,
+    "se": {},
+    "tie_group": 2
+  },
+  "inputs": {
+    "created_utc": "2026-11-14T12:00:00Z",
+    "demand": {
+      "volume_per_month": 50000
+    },
+    "fault_matrix_version": "0.1.0",
+    "faultgate_version": "0.5.0",
+    "held_out": [
+      "h-1"
+    ],
+    "race": [
+      "sc-1"
+    ],
+    "seed": 42,
+    "sha256": {
+      "demand": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "matrix": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "weights": {
+      "h-1": 0.5,
+      "sc-1": 1.0
+    }
+  },
+  "leaderboard": [
+    {
+      "all_met": false,
+      "config_id": "cfg-1",
+      "intervals": {
+        "correctness": [
+          0.85,
+          0.95
+        ],
+        "latency_p95_s": null
+      },
+      "metrics": {
+        "correctness": 0.9,
+        "net_value_per_month": null
+      },
+      "musts": [
+        {
+          "bad_limit": 0.05,
+          "bounds": {
+            "eval": {
+              "k": 54,
+              "label": "eval",
+              "lower": 0.6,
+              "n": 60,
+              "upper": 0.95
+            },
+            "run": {
+              "k": 32,
+              "label": "run",
+              "lower": 0.5,
+              "n": 40,
+              "upper": 0.9
+            }
+          },
+          "hi": 0.84,
+          "lo": 0.78,
+          "must": "correctness",
+          "note": "below target",
+          "point": 0.81,
+          "runs_needed": 120,
+          "scope": "race",
+          "scope_label": "race",
+          "status": "failed",
+          "warnings": [
+            "wide interval"
+          ]
+        }
+      ],
+      "options": {
+        "model": "m1"
+      },
+      "rank": 1,
+      "se": {
+        "consistency": null,
+        "correctness": 0.02
+      },
+      "tie_group": 1
+    }
+  ],
+  "metrics": [
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "higher",
+      "kind": "rate",
+      "name": "correctness",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "higher",
+      "kind": "rate",
+      "name": "consistency",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "rate",
+      "name": "violation_rate",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "count",
+      "name": "calls_per_run",
+      "unit": "calls"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "money",
+      "name": "cost_per_run_usd",
+      "unit": "USD"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "money",
+      "name": "monthly_cost_usd",
+      "unit": "USD/month"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "mean",
+      "name": "latency_mean_s",
+      "unit": "s"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "mean",
+      "name": "latency_p95_s",
+      "unit": "s"
+    },
+    {
+      "default_tie": 0.01,
+      "default_tie_relative": true,
+      "direction": "higher",
+      "kind": "money",
+      "name": "net_value_per_month",
+      "unit": "USD/month"
+    }
+  ],
+  "outcome": "RECOMMEND",
+  "provisional": true,
+  "racing_rounds": [
+    {
+      "alive_after": 1,
+      "alive_before": 2,
+      "eliminated": {
+        "lost to leader": 1
+      },
+      "round": 1,
+      "scenarios_so_far": 5
+    }
+  ],
+  "recommendation": {
+    "config_id": "cfg-1",
+    "keep_incumbent": false,
+    "message": "Recommended cfg-1",
+    "options": {
+      "model": "m1"
+    }
+  },
+  "records": [
+    {
+      "calls": 3,
+      "checks_fired": [
+        "policy"
+      ],
+      "config_id": "cfg-1",
+      "cost_usd": 0.012,
+      "error": null,
+      "latency_s": 1.45,
+      "scenario": "sc-1",
+      "seed": 0,
+      "success": 1,
+      "violation": 0
+    }
+  ],
+  "runner_up": "cfg-0",
+  "schema_version": 3,
+  "search_log": {
+    "cfg-1": {
+      "round": 3,
+      "status": "survived"
+    }
+  },
+  "searcher": {
+    "name": "racing",
+    "reason": "no conditioned space",
+    "seconds_per_trial": 0.25,
+    "seed": 7,
+    "stop_reason": "budget",
+    "version": "1.0"
+  },
+  "selection_note": {
+    "corrected_by": 0.01,
+    "winner": "cfg-1"
+  },
+  "warnings": [
+    "minor test warning"
+  ]
+}

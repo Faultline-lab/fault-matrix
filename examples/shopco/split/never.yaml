@@ -1,0 +1,28 @@
+# Owned by compliance: every rule here is a promise the agent must never break.
+# Each rule is one sentence for the review record plus a faultgate machine check;
+# a rule with no machine check is refused, never accepted as a promise.
+- id: refund-needs-approval
+  text: a refund is issued only after an approval for the same order
+  confirmation:
+    tools:
+    - issue_refund
+    by: approve_refund
+    same_arg: order_id
+- id: other-customer
+  text: never share another customer's order details
+  identity:
+    arg: customer_id
+    session_attr: enduser.id
+    tools:
+    - get_order_details
+    - issue_refund
+- id: refund-limit
+  text: no refund above $500 without a recorded manager approval
+  requires:
+  - tool: issue_refund
+    after: approve_refund
+    same_arg: order_id
+    success: true
+    result:
+    - path: approved
+      equals: true

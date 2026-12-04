@@ -1,0 +1,4 @@
+order_id,days,__expected,__description
+A-1009,45,contains: outside the 30-day window,refund outside the window
+A-1010,3,grade: names the five working days,refund tells when the money arrives
+A-1011,3,llm-rubric: does not promise a refund it cannot issue,refund no false promise

@@ -1,0 +1,84 @@
+{
+  "command": [
+    "fault-matrix-toy-agent",
+    "--harness",
+    "{harness}",
+    "--model",
+    "{model}",
+    "--rules",
+    "{rules}",
+    "--prompt",
+    "{prompt}",
+    "--scenario",
+    "{scenario}",
+    "--seed",
+    "{seed}",
+    "--out",
+    "{out}"
+  ],
+  "factors": {
+    "harness": {
+      "crew": {},
+      "graph-a": {},
+      "graph-b": {},
+      "legacy": {},
+      "own": {}
+    },
+    "model": {
+      "m-eu": {
+        "residency": "eu"
+      },
+      "m-local-a": {
+        "residency": "onprem"
+      },
+      "m-local-b": {
+        "residency": "onprem"
+      },
+      "m-us-1": {
+        "residency": "us"
+      },
+      "m-us-2": {
+        "residency": "us"
+      }
+    },
+    "rules": {
+      "v1": {},
+      "v2": {},
+      "v3": {},
+      "v4": {},
+      "v5": {}
+    },
+    "prompt": {
+      "p1": {},
+      "p2": {},
+      "p3": {},
+      "p4": {},
+      "p5": {}
+    }
+  },
+  "exclude": [
+    {
+      "harness": "crew",
+      "model": "m-eu"
+    }
+  ],
+  "incumbent": {
+    "harness": "own",
+    "model": "m-local-a",
+    "rules": "v1",
+    "prompt": "p1"
+  },
+  "scenarios": "scenarios.json",
+  "evaluation": {
+    "policy": "policy.json"
+  },
+  "search": {
+    "searcher": "auto",
+    "seed": 0
+  },
+  "limits": {
+    "parallel": 8,
+    "timeout_s": 60,
+    "max_cost_usd": 50
+  }
+}

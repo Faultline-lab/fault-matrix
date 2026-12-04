@@ -1,0 +1,14 @@
+{
+  "volume_per_month": 1000,
+  "must": [
+    {
+      "metric": "correctness",
+      "min": 0.5
+    }
+  ],
+  "prefer": [
+    {
+      "metric": "correctness"
+    }
+  ]
+}

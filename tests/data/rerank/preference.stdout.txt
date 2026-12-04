@@ -1,0 +1,10 @@
+leaderboard (4 configurations):
+#1 (tie group 1) cfg_aaa  musts unknown correctness=1.0000 (search estimate (optimistic))  model=m-a rules=v1
+#2 (tie group 1) cfg_ccc  musts unknown correctness=1.0000 (search estimate (optimistic))  model=m-c rules=v1
+#3 (tie group 2) cfg_bbb  musts unknown correctness=0.5000 (search estimate (optimistic))  model=m-b rules=v1
+#4 (tie group 3) cfg_ddd  musts unknown correctness=0.0000 (search estimate (optimistic))  model=m-d rules=v1
+must: correctness unknown point 1.0000 interval [0.4729, 1.0000] (on your scenario set) (search estimate (optimistic))
+provisional: demand differs from the demand used during search; dropped configurations should be raced again
+run `fault-matrix run` again with the new demand
+configurations to race again (1):
+  cfg_ccc: inferior point estimate

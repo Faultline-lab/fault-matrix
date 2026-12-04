@@ -1,0 +1,31 @@
+# The same agent as ../faultmatrix.yaml, split across owners (plan 2.4).
+# tests, never and needs each point at the file their owner maintains; every
+# referenced file stays inside this project folder.
+name: shopco-refund-agent
+agent:
+  command: [python, run_agent.py, "--model={model}", "--prompt={prompt}", "--rules={rules}",
+            "--task={task}", "--seed={seed}", "--out={out}"]
+current: {model: gpt-4.1, prompt: v3, rules: v2}
+try:
+  model:
+    gpt-4.1: {}
+    claude-sonnet-5-5: {}
+    deepseek-v4.1-flash: {}
+    llama-local:
+      residency: onprem
+      licence: apache-2.0
+      price:
+        gpu_hour_usd: 2.4
+        concurrency: 16
+  prompt:
+    v3: {}
+    v4-short: {}
+    v4-strict: {}
+  rules:
+    v2: {}
+    v3: {}
+
+tests: tests.csv
+never: never.yaml
+needs: needs.yaml
+limits: {budget_usd: 50, parallel: 8}

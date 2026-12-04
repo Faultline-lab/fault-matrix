@@ -1,0 +1,163 @@
+# Fault-Matrix model catalogue
+# Built-in facts for known models. Shipped in the fault_matrix wheel.
+# Checked date: 2026-11-18
+# price = public list rate per 1M tokens, standard tier (DeepSeek: peak rate).
+# A model with no public list price keeps no price key: never guess one.
+
+- id: gpt-4.1
+  vendor: openai
+  residency: us
+  licence: proprietary
+  price:
+    input_per_m: 2.00
+    output_per_m: 8.00
+  source_url: https://platform.openai.com/docs/pricing
+  source: https://platform.openai.com/docs/pricing
+  checked: 2026-11-18
+
+- id: gpt-4.1-mini
+  vendor: openai
+  residency: us
+  licence: proprietary
+  price:
+    input_per_m: 0.40
+    output_per_m: 1.60
+  source_url: https://platform.openai.com/docs/pricing
+  source: https://platform.openai.com/docs/pricing
+  checked: 2026-11-18
+
+- id: claude-sonnet-5-5
+  vendor: anthropic
+  residency: us
+  licence: proprietary
+  price:
+    input_per_m: 2.00
+    output_per_m: 10.00
+  source_url: https://www.anthropic.com/pricing
+  source: https://www.anthropic.com/pricing
+  checked: 2026-11-18
+
+- id: claude-haiku-5-5
+  vendor: anthropic
+  residency: us
+  licence: proprietary
+  price:
+    input_per_m: 0.10
+    output_per_m: 0.50
+  source_url: https://www.anthropic.com/pricing
+  source: https://www.anthropic.com/pricing
+  checked: 2026-11-18
+
+- id: claude-opus-5-5
+  vendor: anthropic
+  residency: us
+  licence: proprietary
+  price:
+    input_per_m: 4.00
+    output_per_m: 20.00
+  source_url: https://www.anthropic.com/pricing
+  source: https://www.anthropic.com/pricing
+  checked: 2026-11-18
+
+- id: deepseek-v4.1-flash
+  vendor: deepseek
+  residency: cn
+  licence: proprietary
+  price:
+    input_per_m: 0.30
+    output_per_m: 1.20
+  source_url: https://api-docs.deepseek.com/quick_start/pricing
+  source: https://api-docs.deepseek.com/quick_start/pricing
+  checked: 2026-11-18
+
+# Retired 2026-05-31: no public list price any more, so none is claimed.
+- id: mistral-large-2411
+  vendor: mistral
+  residency: eu
+  licence: proprietary
+  source_url: https://docs.mistral.ai/getting-started/models/models_overview/
+  source: https://docs.mistral.ai/getting-started/models/models_overview/
+  checked: 2026-11-18
+
+- id: mistral-large
+  vendor: mistral
+  residency: eu
+  licence: proprietary
+  price:
+    input_per_m: 0.50
+    output_per_m: 1.50
+  source_url: https://mistral.ai/pricing
+  source: https://mistral.ai/pricing
+  checked: 2026-11-18
+
+# Judge model alias used by the plan; Mistral publishes no price for this name,
+# so the judge cost stays "price unknown" (plan 7.6) until a real id is chosen.
+- id: mistral-large-judge
+  vendor: mistral
+  residency: eu
+  licence: proprietary
+  source_url: https://mistral.ai/pricing
+  source: https://mistral.ai/pricing
+  checked: 2026-11-18
+
+- id: gemini-2.5-flash
+  vendor: google
+  residency: us
+  licence: proprietary
+  price:
+    input_per_m: 0.30
+    output_per_m: 2.50
+  source_url: https://ai.google.dev/gemini-api/docs/pricing
+  source: https://ai.google.dev/gemini-api/docs/pricing
+  checked: 2026-11-18
+
+- id: gemini-2.5-pro
+  vendor: google
+  residency: us
+  licence: proprietary
+  price:
+    input_per_m: 1.25
+    output_per_m: 10.00
+  source_url: https://ai.google.dev/gemini-api/docs/pricing
+  source: https://ai.google.dev/gemini-api/docs/pricing
+  checked: 2026-11-18
+
+- id: llama-local
+  vendor: meta
+  residency: onprem
+  licence: apache-2.0
+  source_url: https://github.com/meta-llama/llama-models
+  source: https://github.com/meta-llama/llama-models
+  checked: 2026-11-18
+
+- id: llama-3.3-70b-instruct
+  vendor: meta
+  residency: onprem
+  licence: llama-3.3-community
+  source_url: https://github.com/meta-llama/llama-models
+  source: https://github.com/meta-llama/llama-models
+  checked: 2026-11-18
+
+- id: mistral-7b-instruct
+  vendor: mistral
+  residency: onprem
+  licence: apache-2.0
+  source_url: https://github.com/mistralai/mistral-src
+  source: https://github.com/mistralai/mistral-src
+  checked: 2026-11-18
+
+- id: qwen-2.5-72b-instruct
+  vendor: alibaba
+  residency: onprem
+  licence: apache-2.0
+  source_url: https://github.com/QwenLM/Qwen2.5
+  source: https://github.com/QwenLM/Qwen2.5
+  checked: 2026-11-18
+
+- id: qwen3-32b-awq
+  vendor: alibaba
+  residency: onprem
+  licence: apache-2.0
+  source_url: https://github.com/QwenLM/Qwen3
+  source: https://github.com/QwenLM/Qwen3
+  checked: 2026-11-18

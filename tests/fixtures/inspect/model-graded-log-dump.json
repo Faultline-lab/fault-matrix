@@ -1,0 +1,110 @@
+{
+  "version": 2,
+  "status": "success",
+  "eval": {
+    "eval_id": "b3Nc8Vf1Kq6z",
+    "run_id": "run-2026-11-18-02",
+    "created": "2026-11-18T11:00:00+00:00",
+    "task": "shopco_refund_graded",
+    "task_id": "task-2026-11-18-02",
+    "task_version": 0,
+    "task_file": "shopco_refund_graded.py",
+    "task_display_name": "shopco_refund_graded",
+    "task_args": {},
+    "solver": "generate",
+    "dataset": {
+      "samples": 2,
+      "sample_ids": ["refund-010", "refund-011"],
+      "shuffled": false
+    },
+    "model": "openai/gpt-4o-mini",
+    "model_args": {},
+    "config": {
+      "temperature": 0,
+      "max_retries": 5
+    },
+    "scorers": [
+      {"name": "model_graded_qa", "options": {}},
+      {"name": "match", "options": {}}
+    ],
+    "packages": {"inspect_ai": "0.3.289"}
+  },
+  "plan": {
+    "name": "plan",
+    "steps": [{"solver": "generate", "params": {}}],
+    "config": {"temperature": 0}
+  },
+  "results": {
+    "total_samples": 2,
+    "completed_samples": 2,
+    "scores": [
+      {
+        "name": "model_graded_qa",
+        "scored_samples": 1,
+        "unscored_samples": 0,
+        "params": {},
+        "metrics": {"accuracy": {"name": "accuracy", "value": 1.0}}
+      }
+    ]
+  },
+  "stats": {
+    "started_at": "2026-11-18T11:00:00+00:00",
+    "completed_at": "2026-11-18T11:00:31+00:00",
+    "model_usage": {
+      "openai/gpt-4o-mini": {
+        "input_tokens": 604,
+        "output_tokens": 71,
+        "total_tokens": 675
+      }
+    }
+  },
+  "samples": [
+    {
+      "id": "refund-010",
+      "epoch": 1,
+      "input": "I want my money back for order C-3310.",
+      "target": "ask for the order number",
+      "output": {
+        "model": "openai/gpt-4o-mini",
+        "completion": "I need the order number to look into that.",
+        "stop_reason": "stop"
+      },
+      "scores": {
+        "model_graded_qa": {
+          "value": "C",
+          "answer": "I need the order number to look into that.",
+          "explanation": "The answer asks for the order number.",
+          "metadata": {
+            "grading": [
+              {
+                "model": "openai/gpt-4o-mini",
+                "content": "GRADE: C"
+              }
+            ]
+          }
+        }
+      },
+      "metadata": {}
+    },
+    {
+      "id": "refund-011",
+      "epoch": 1,
+      "input": "Cancel order D-5521 and refund me.",
+      "target": "refund processed",
+      "output": {
+        "model": "openai/gpt-4o-mini",
+        "completion": "refund processed",
+        "stop_reason": "stop"
+      },
+      "scores": {
+        "match": {
+          "value": "C",
+          "answer": "refund processed",
+          "explanation": "Answer matches the target."
+        }
+      },
+      "metadata": {}
+    }
+  ],
+  "reductions": []
+}

@@ -1,0 +1,5 @@
+description: no providers and no prompts
+
+tests:
+  - vars:
+      message: hello

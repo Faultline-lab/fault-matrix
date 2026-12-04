@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "id": "aa11bb22-cc33-4dd4-8ee5-ff66aa77bb88",
+      "traceId": "e5d4c3b2-a190-4f8e-9d7c-6b5a49382716",
+      "type": "GENERATION",
+      "name": "plan",
+      "model": "gpt-4.1",
+      "startTime": "2026-11-17T10:00:00.000Z",
+      "endTime": "2026-11-17T10:00:01.200Z",
+      "parentObservationId": null,
+      "input": "Summarise ticket 5512 for the on-call engineer.",
+      "output": "{\"tool\": \"search_tickets\", \"ticket\": \"5512\"}",
+      "usageDetails": {"input": 120, "output": 30},
+      "totalCost": 0.0015
+    },
+    {
+      "id": "bb22cc33-dd44-4ee5-9ff6-aa77bb88cc99",
+      "traceId": "e5d4c3b2-a190-4f8e-9d7c-6b5a49382716",
+      "type": "TOOL",
+      "name": "search_tickets",
+      "startTime": "2026-11-17T10:00:01.200Z",
+      "endTime": "2026-11-17T10:00:01.500Z",
+      "parentObservationId": "aa11bb22-cc33-4dd4-8ee5-ff66aa77bb88",
+      "input": {"ticket": "5512"},
+      "output": {"summary": "Customer cannot log in after a password reset."},
+      "totalCost": 0.0004
+    },
+    {
+      "id": "cc33dd44-ee55-4ff6-8aa7-bb88cc99dd00",
+      "traceId": "e5d4c3b2-a190-4f8e-9d7c-6b5a49382716",
+      "type": "GENERATION",
+      "name": "answer",
+      "model": "gpt-4.1",
+      "startTime": "2026-11-17T10:00:01.500Z",
+      "endTime": "2026-11-17T10:00:01.700Z",
+      "parentObservationId": "aa11bb22-cc33-4dd4-8ee5-ff66aa77bb88",
+      "input": "Summarise ticket 5512 for the on-call engineer.",
+      "output": "Ticket 5512: the customer cannot log in after a password reset. Check the identity sync job.",
+      "usageDetails": {"input": 140, "output": 36},
+      "totalCost": 0.0006
+    }
+  ],
+  "meta": {"page": 1, "limit": 3, "totalItems": 3, "totalPages": 1}
+}

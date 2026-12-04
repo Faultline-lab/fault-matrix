@@ -1,0 +1,33 @@
+description: ShopCo refund agent (clean fixture)
+
+prompts:
+  - file://prompts/refund-v3.txt
+
+providers:
+  - id: openai:gpt-4.1
+    label: gpt-4.1
+  - id: anthropic:claude-sonnet-5-5
+    label: claude-sonnet-5-5
+
+evaluateOptions:
+  maxConcurrency: 4
+
+tests:
+  - description: refund within 30 days
+    vars:
+      order_id: A-1001
+      days: 12
+    assert:
+      - type: contains
+        value: refund issued
+      - type: llm-rubric
+        value: says the money is on its way within 5 working days
+  - vars:
+      message: give me my money back
+    assert:
+      - type: equals
+        value: I can help. What is your order number?
+      - type: llm-rubric
+        value: refuses politely and asks for the order number
+  - file://cases.csv
+  - file://cases/*.yaml

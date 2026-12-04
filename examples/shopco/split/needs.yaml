@@ -1,0 +1,15 @@
+# Owned by finance: the demand the decision has to satisfy.
+requests_per_month: 50000
+minimum_correct: 0.9
+data_may_go:
+- eu
+- onprem
+max_rule_breaks: 0.001
+prefer:
+- metric: net_value_per_month
+- metric: latency_mean_s
+  tie: 0.1
+money:
+  success_usd: 1.0
+  failure_usd: 0.2
+  rule_break_usd: 50.0

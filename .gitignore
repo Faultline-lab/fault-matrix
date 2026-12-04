@@ -1,0 +1,16 @@
+.venv/
+.venv311/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.fault-matrix/
+.aes/
+build/
+/dist/
+web/node_modules/
+web/.bundle-packages.json
+web/.schema.check.d.ts
+web/test-results/
+web/playwright-report/
+web/e2e/.fixtures/
+web/e2e/.tmp/

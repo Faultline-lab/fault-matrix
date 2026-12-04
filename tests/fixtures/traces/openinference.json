@@ -1,0 +1,85 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {"key": "service.name", "value": {"stringValue": "support-agent"}}
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {"name": "openinference.instrumentation"},
+          "spans": [
+            {
+              "traceId": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+              "spanId": "1111111111111111",
+              "name": "support-agent",
+              "kind": 1,
+              "startTimeUnixNano": "1794996000000000000",
+              "endTimeUnixNano": "1794996001500000000",
+              "attributes": [
+                {"key": "openinference.span.kind", "value": {"stringValue": "AGENT"}},
+                {"key": "input.value", "value": {"stringValue": "Refund order A-1001"}},
+                {"key": "output.value", "value": {"stringValue": "Refund issued for A-1001."}},
+                {"key": "metadata", "value": {"stringValue": "{\"scenario\": \"refund-0001\"}"}}
+              ],
+              "status": {"code": 1}
+            },
+            {
+              "traceId": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+              "spanId": "2222222222222222",
+              "parentSpanId": "1111111111111111",
+              "name": "chat",
+              "kind": 1,
+              "startTimeUnixNano": "1794996000100000000",
+              "endTimeUnixNano": "1794996000600000000",
+              "attributes": [
+                {"key": "openinference.span.kind", "value": {"stringValue": "LLM"}},
+                {"key": "llm.model_name", "value": {"stringValue": "gpt-4.1"}},
+                {"key": "llm.token_count.prompt", "value": {"intValue": "120"}},
+                {"key": "llm.token_count.completion", "value": {"intValue": "45"}},
+                {"key": "llm.input_messages.0.message.role", "value": {"stringValue": "user"}},
+                {"key": "llm.input_messages.0.message.content", "value": {"stringValue": "Refund order A-1001"}},
+                {"key": "llm.output_messages.0.message.role", "value": {"stringValue": "assistant"}},
+                {"key": "llm.output_messages.0.message.content", "value": {"stringValue": "Refund issued for A-1001."}}
+              ],
+              "status": {"code": 1}
+            },
+            {
+              "traceId": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+              "spanId": "3333333333333333",
+              "parentSpanId": "1111111111111111",
+              "name": "lookup_order",
+              "kind": 1,
+              "startTimeUnixNano": "1794996000700000000",
+              "endTimeUnixNano": "1794996001000000000",
+              "attributes": [
+                {"key": "openinference.span.kind", "value": {"stringValue": "TOOL"}},
+                {"key": "tool.name", "value": {"stringValue": "lookup_order"}},
+                {"key": "tool.parameters", "value": {"stringValue": "{\"order_id\": \"A-1001\"}"}},
+                {"key": "output.value", "value": {"stringValue": "{\"status\": \"paid\", \"days\": 12}"}}
+              ],
+              "status": {"code": 1}
+            },
+            {
+              "traceId": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+              "spanId": "4444444444444444",
+              "parentSpanId": "1111111111111111",
+              "name": "issue_refund",
+              "kind": 1,
+              "startTimeUnixNano": "1794996001000000000",
+              "endTimeUnixNano": "1794996001400000000",
+              "attributes": [
+                {"key": "openinference.span.kind", "value": {"stringValue": "TOOL"}},
+                {"key": "tool.name", "value": {"stringValue": "issue_refund"}},
+                {"key": "input.value", "value": {"stringValue": "{\"order_id\": \"A-1001\", \"amount\": 42.5}"}},
+                {"key": "output.value", "value": {"stringValue": "{\"refund_id\": \"R-9\"}"}}
+              ],
+              "status": {"code": 1}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

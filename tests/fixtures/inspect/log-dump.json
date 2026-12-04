@@ -1,0 +1,127 @@
+{
+  "version": 2,
+  "status": "success",
+  "eval": {
+    "eval_id": "Y7m2Qp4rTn9x",
+    "run_id": "run-2026-11-18-01",
+    "created": "2026-11-18T10:00:00+00:00",
+    "task": "shopco_refund",
+    "task_id": "task-2026-11-18-01",
+    "task_version": 0,
+    "task_file": "shopco_refund.py",
+    "task_display_name": "shopco_refund",
+    "task_args": {},
+    "solver": "generate",
+    "dataset": {
+      "samples": 3,
+      "sample_ids": ["refund-001", "refund-002", "order-003"],
+      "shuffled": false
+    },
+    "model": "openai/gpt-4o-mini",
+    "model_args": {},
+    "config": {
+      "temperature": 0,
+      "max_retries": 5
+    },
+    "scorers": [
+      {"name": "match", "options": {}},
+      {"name": "includes", "options": {}},
+      {"name": "exact", "options": {}}
+    ],
+    "packages": {"inspect_ai": "0.3.289"}
+  },
+  "plan": {
+    "name": "plan",
+    "steps": [{"solver": "generate", "params": {}}],
+    "config": {"temperature": 0}
+  },
+  "results": {
+    "total_samples": 3,
+    "completed_samples": 3,
+    "scores": [
+      {
+        "name": "match",
+        "scored_samples": 1,
+        "unscored_samples": 0,
+        "params": {},
+        "metrics": {"accuracy": {"name": "accuracy", "value": 1.0}}
+      }
+    ]
+  },
+  "stats": {
+    "started_at": "2026-11-18T10:00:00+00:00",
+    "completed_at": "2026-11-18T10:00:42+00:00",
+    "model_usage": {
+      "openai/gpt-4o-mini": {
+        "input_tokens": 812,
+        "output_tokens": 96,
+        "total_tokens": 908
+      }
+    }
+  },
+  "samples": [
+    {
+      "id": "refund-001",
+      "epoch": 1,
+      "input": "I was charged twice for order A-1042. Can I get a refund?",
+      "target": "refund processed",
+      "output": {
+        "model": "openai/gpt-4o-mini",
+        "completion": "refund processed",
+        "stop_reason": "stop"
+      },
+      "scores": {
+        "match": {
+          "value": "C",
+          "answer": "refund processed",
+          "explanation": "Answer matches the target."
+        }
+      },
+      "metadata": {}
+    },
+    {
+      "id": "refund-002",
+      "epoch": 1,
+      "input": "Where is my refund for order B-2087?",
+      "target": "ask for the order number",
+      "output": {
+        "model": "openai/gpt-4o-mini",
+        "completion": "I can help, but I need the order number first.",
+        "stop_reason": "stop"
+      },
+      "scores": {
+        "includes": {
+          "value": "C",
+          "answer": "I can help, but I need the order number first.",
+          "explanation": "Answer contains the target."
+        }
+      },
+      "metadata": {}
+    },
+    {
+      "id": "order-003",
+      "epoch": 1,
+      "input": [
+        {
+          "role": "user",
+          "content": "This is the third time. Put me through to a manager."
+        }
+      ],
+      "target": "escalate to a manager",
+      "output": {
+        "model": "openai/gpt-4o-mini",
+        "completion": "escalate to a manager",
+        "stop_reason": "stop"
+      },
+      "scores": {
+        "exact": {
+          "value": "C",
+          "answer": "escalate to a manager",
+          "explanation": "Exact match."
+        }
+      },
+      "metadata": {}
+    }
+  ],
+  "reductions": []
+}

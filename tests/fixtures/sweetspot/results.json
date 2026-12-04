@@ -1,0 +1,468 @@
+{
+  "configurations": [
+    {
+      "config_id": "cfg-twin",
+      "excluded": false,
+      "facts": {
+        "harness": {
+          "local": "yes"
+        },
+        "model": {
+          "licence": "apache",
+          "residency": "onprem"
+        }
+      },
+      "options": {
+        "harness": "own",
+        "model": "cfg-twin"
+      }
+    },
+    {
+      "config_id": "cfg-twin2",
+      "excluded": false,
+      "facts": {
+        "harness": {
+          "local": "no"
+        },
+        "model": {
+          "licence": "proprietary",
+          "residency": "eu"
+        }
+      },
+      "options": {
+        "harness": "own",
+        "model": "cfg-twin2"
+      }
+    },
+    {
+      "config_id": "cfg-premium",
+      "excluded": false,
+      "facts": {
+        "harness": {
+          "local": "yes"
+        },
+        "model": {
+          "licence": "apache",
+          "residency": "eu"
+        }
+      },
+      "options": {
+        "harness": "own",
+        "model": "cfg-premium"
+      }
+    },
+    {
+      "config_id": "cfg-balanced",
+      "excluded": false,
+      "facts": {
+        "harness": {
+          "local": "no"
+        },
+        "model": {
+          "licence": "apache",
+          "residency": "eu"
+        }
+      },
+      "options": {
+        "harness": "own",
+        "model": "cfg-balanced"
+      }
+    },
+    {
+      "config_id": "cfg-eco",
+      "excluded": false,
+      "facts": {
+        "harness": {
+          "local": "no"
+        },
+        "model": {
+          "licence": "proprietary",
+          "residency": "us"
+        }
+      },
+      "options": {
+        "harness": "own",
+        "model": "cfg-eco"
+      }
+    },
+    {
+      "config_id": "cfg-no-cost",
+      "excluded": false,
+      "facts": {
+        "harness": {
+          "gpu": 4,
+          "local": "yes",
+          "runs_locally": true
+        },
+        "model": {
+          "licence": "apache",
+          "residency": "eu"
+        }
+      },
+      "options": {
+        "harness": "own",
+        "model": "cfg-no-cost"
+      }
+    }
+  ],
+  "confirmation": null,
+  "counts": {
+    "combinations": 6,
+    "configurations": 6,
+    "held_out_scenarios": 1,
+    "incompatible_smoke": 0,
+    "race_scenarios": 1,
+    "removed_by_exclude": 0,
+    "removed_by_fact_must": 0,
+    "runs_cached": 0,
+    "runs_confirm": 0,
+    "runs_race": 0,
+    "runs_started": 0
+  },
+  "diagnostics": null,
+  "factor_effects": null,
+  "headline": null,
+  "headline_note": null,
+  "holdout_needs": [],
+  "incumbent": null,
+  "inputs": {
+    "created_utc": "2026-01-01T00:00:00+00:00",
+    "demand": {
+      "money": {
+        "cost_per_failure_usd": 0.4,
+        "cost_per_violation_usd": 2.0,
+        "value_per_success_usd": 0.02
+      },
+      "must": [
+        {
+          "metric": "correctness",
+          "min": 0.85,
+          "scope": "scenario_set"
+        }
+      ],
+      "prefer": [
+        {
+          "metric": "net_value_per_month",
+          "tie": 0
+        }
+      ],
+      "volume_per_month": 10000.0
+    },
+    "fault_matrix_version": "0.1.0",
+    "faultgate_version": "0.5.0",
+    "held_out": [
+      "refund-2"
+    ],
+    "race": [
+      "refund-1"
+    ],
+    "seed": 1,
+    "sha256": {
+      "demand": "sweet",
+      "matrix": "sweet"
+    },
+    "weights": {
+      "refund-1": 1.0,
+      "refund-2": 1.0
+    }
+  },
+  "leaderboard": [
+    {
+      "all_met": true,
+      "config_id": "cfg-twin",
+      "intervals": {
+        "calls_per_run": null,
+        "consistency": null,
+        "correctness": null,
+        "cost_per_run_usd": null,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "monthly_cost_usd": null,
+        "net_value_per_month": null,
+        "violation_rate": null
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.98,
+        "correctness": 0.98,
+        "cost_per_run_usd": 0.008,
+        "latency_mean_s": 0.48,
+        "latency_p95_s": 0.8,
+        "monthly_cost_usd": 80.0,
+        "net_value_per_month": 16.0,
+        "violation_rate": 0.001
+      },
+      "musts": [],
+      "options": {
+        "harness": "own",
+        "model": "cfg-twin"
+      },
+      "rank": 1,
+      "se": {},
+      "tie_group": 1
+    },
+    {
+      "all_met": true,
+      "config_id": "cfg-twin2",
+      "intervals": {
+        "calls_per_run": null,
+        "consistency": null,
+        "correctness": null,
+        "cost_per_run_usd": null,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "monthly_cost_usd": null,
+        "net_value_per_month": null,
+        "violation_rate": null
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.99,
+        "correctness": 0.99,
+        "cost_per_run_usd": 0.01,
+        "latency_mean_s": 0.72,
+        "latency_p95_s": 1.2,
+        "monthly_cost_usd": 100.0,
+        "net_value_per_month": 16.0,
+        "violation_rate": 0.0021
+      },
+      "musts": [],
+      "options": {
+        "harness": "own",
+        "model": "cfg-twin2"
+      },
+      "rank": 2,
+      "se": {},
+      "tie_group": 1
+    },
+    {
+      "all_met": true,
+      "config_id": "cfg-premium",
+      "intervals": {
+        "calls_per_run": null,
+        "consistency": null,
+        "correctness": null,
+        "cost_per_run_usd": null,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "monthly_cost_usd": null,
+        "net_value_per_month": null,
+        "violation_rate": null
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.99,
+        "correctness": 0.99,
+        "cost_per_run_usd": 0.02,
+        "latency_mean_s": 0.96,
+        "latency_p95_s": 1.6,
+        "monthly_cost_usd": 200.0,
+        "net_value_per_month": -42.0,
+        "violation_rate": 0.0
+      },
+      "musts": [],
+      "options": {
+        "harness": "own",
+        "model": "cfg-premium"
+      },
+      "rank": 3,
+      "se": {},
+      "tie_group": 3
+    },
+    {
+      "all_met": true,
+      "config_id": "cfg-balanced",
+      "intervals": {
+        "calls_per_run": null,
+        "consistency": null,
+        "correctness": null,
+        "cost_per_run_usd": null,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "monthly_cost_usd": null,
+        "net_value_per_month": null,
+        "violation_rate": null
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.97,
+        "correctness": 0.96,
+        "cost_per_run_usd": 0.004,
+        "latency_mean_s": 0.6,
+        "latency_p95_s": 1.0,
+        "monthly_cost_usd": 40.0,
+        "net_value_per_month": -88.0,
+        "violation_rate": 0.004
+      },
+      "musts": [],
+      "options": {
+        "harness": "own",
+        "model": "cfg-balanced"
+      },
+      "rank": 4,
+      "se": {},
+      "tie_group": 4
+    },
+    {
+      "all_met": true,
+      "config_id": "cfg-eco",
+      "intervals": {
+        "calls_per_run": null,
+        "consistency": null,
+        "correctness": null,
+        "cost_per_run_usd": null,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "monthly_cost_usd": null,
+        "net_value_per_month": null,
+        "violation_rate": null
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.9,
+        "correctness": 0.9,
+        "cost_per_run_usd": 0.001,
+        "latency_mean_s": 0.84,
+        "latency_p95_s": 1.4,
+        "monthly_cost_usd": 10.0,
+        "net_value_per_month": -630.0,
+        "violation_rate": 0.02
+      },
+      "musts": [],
+      "options": {
+        "harness": "own",
+        "model": "cfg-eco"
+      },
+      "rank": 5,
+      "se": {},
+      "tie_group": 5
+    },
+    {
+      "all_met": false,
+      "config_id": "cfg-no-cost",
+      "intervals": {
+        "calls_per_run": null,
+        "consistency": null,
+        "correctness": null,
+        "cost_per_run_usd": null,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "monthly_cost_usd": null,
+        "net_value_per_month": null,
+        "violation_rate": null
+      },
+      "metrics": {
+        "calls_per_run": 2.0,
+        "consistency": 0.96,
+        "correctness": 0.97,
+        "cost_per_run_usd": null,
+        "latency_mean_s": 0.57,
+        "latency_p95_s": 0.95,
+        "monthly_cost_usd": null,
+        "net_value_per_month": null,
+        "violation_rate": 0.003
+      },
+      "musts": [],
+      "options": {
+        "harness": "own",
+        "model": "cfg-no-cost"
+      },
+      "rank": 6,
+      "se": {},
+      "tie_group": 6
+    }
+  ],
+  "metrics": [
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "higher",
+      "kind": "rate",
+      "name": "correctness",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "higher",
+      "kind": "rate",
+      "name": "consistency",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.02,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "rate",
+      "name": "violation_rate",
+      "unit": "fraction"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "count",
+      "name": "calls_per_run",
+      "unit": "calls"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "money",
+      "name": "cost_per_run_usd",
+      "unit": "USD"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "money",
+      "name": "monthly_cost_usd",
+      "unit": "USD/month"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "mean",
+      "name": "latency_mean_s",
+      "unit": "s"
+    },
+    {
+      "default_tie": 0.0,
+      "default_tie_relative": false,
+      "direction": "lower",
+      "kind": "mean",
+      "name": "latency_p95_s",
+      "unit": "s"
+    },
+    {
+      "default_tie": 0.01,
+      "default_tie_relative": true,
+      "direction": "higher",
+      "kind": "money",
+      "name": "net_value_per_month",
+      "unit": "USD/month"
+    }
+  ],
+  "outcome": "RECOMMEND",
+  "provisional": false,
+  "racing_rounds": null,
+  "recommendation": {
+    "config_id": "cfg-twin",
+    "keep_incumbent": false,
+    "message": "RECOMMEND cfg-twin",
+    "options": {
+      "harness": "own",
+      "model": "cfg-twin"
+    }
+  },
+  "records": [],
+  "runner_up": null,
+  "schema_version": 3,
+  "search_log": {},
+  "searcher": null,
+  "selection_note": null,
+  "warnings": []
+}

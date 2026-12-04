@@ -1,0 +1,42 @@
+[
+  {
+    "id": "span-root",
+    "root_span_id": "span-root",
+    "span_parents": [],
+    "span_attributes": {"type": "task", "name": "support-agent"},
+    "input": "Refund order A-1001",
+    "output": "Refund issued for A-1001.",
+    "metadata": {"scenario": "refund-0001"},
+    "metrics": {"start": 1794996000000000000, "end": 1794996001500000000}
+  },
+  {
+    "id": "span-llm",
+    "root_span_id": "span-root",
+    "span_parents": ["span-root"],
+    "span_attributes": {"type": "llm", "name": "chat"},
+    "metrics": {
+      "start": 1794996000100000000,
+      "end": 1794996000600000000,
+      "prompt_tokens": 120,
+      "completion_tokens": 45
+    }
+  },
+  {
+    "id": "span-tool-1",
+    "root_span_id": "span-root",
+    "span_parents": ["span-root"],
+    "span_attributes": {"type": "tool", "name": "lookup_order"},
+    "input": "{\"order_id\": \"A-1001\"}",
+    "output": "{\"status\": \"paid\", \"days\": 12}",
+    "metrics": {"start": 1794996000700000000, "end": 1794996001000000000}
+  },
+  {
+    "id": "span-tool-2",
+    "root_span_id": "span-root",
+    "span_parents": ["span-root"],
+    "span_attributes": {"type": "tool", "name": "issue_refund"},
+    "input": "{\"order_id\": \"A-1001\", \"amount\": 42.5}",
+    "output": "{\"refund_id\": \"R-9\"}",
+    "metrics": {"start": 1794996001000000000, "end": 1794996001400000000}
+  }
+]

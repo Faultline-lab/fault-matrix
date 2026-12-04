@@ -1,0 +1,7 @@
+- description: another customer's order
+  vars:
+    order_id: B-7710
+    customer_id: C-900
+  assert:
+    - type: icontains
+      value: another customer's order

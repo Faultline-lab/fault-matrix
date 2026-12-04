@@ -1,0 +1,20 @@
+description: ShopCo refund agent (defaultTest fixture)
+
+providers:
+  - openai:gpt-4.1
+
+prompts:
+  - 'Reply as the ShopCo refund agent in one short sentence: {{question}}'
+
+defaultTest:
+  assert:
+    - type: contains
+      value: ShopCo
+
+tests:
+  - vars:
+      question: where is my order?
+  - vars:
+      question: can I get a refund?
+  - vars:
+      question: change my delivery address

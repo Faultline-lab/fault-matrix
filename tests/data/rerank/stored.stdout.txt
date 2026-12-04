@@ -1,0 +1,6 @@
+leaderboard (4 configurations):
+#1 (tie group 1) cfg_aaa  musts unknown calls_per_run=2.0000 (search estimate (optimistic))  model=m-a rules=v1
+#2 (tie group 1) cfg_bbb  musts unknown calls_per_run=2.0000 (search estimate (optimistic))  model=m-b rules=v1
+#3 (tie group 1) cfg_ddd  musts unknown calls_per_run=2.0000 (search estimate (optimistic))  model=m-d rules=v1
+#4 (tie group 2) cfg_ccc  musts unknown calls_per_run=6.0000 (search estimate (optimistic))  model=m-c rules=v1
+must: correctness unknown point 1.0000 interval [0.4729, 1.0000] (on your scenario set) (search estimate (optimistic))

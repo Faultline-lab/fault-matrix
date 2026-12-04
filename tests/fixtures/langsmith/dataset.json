@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ls-eg-001",
+    "dataset_id": "ds-456",
+    "inputs": {
+      "question": "What is the boiling point of water at sea level?"
+    },
+    "outputs": {
+      "answer": "100 degrees Celsius"
+    },
+    "metadata": {
+      "subject": "physics"
+    },
+    "created_at": "2026-11-18T08:00:00Z"
+  },
+  {
+    "id": "ls-eg-002",
+    "dataset_id": "ds-456",
+    "inputs": {
+      "question": "Who wrote Hamlet?"
+    },
+    "outputs": {
+      "answer": "William Shakespeare"
+    },
+    "metadata": {
+      "subject": "literature"
+    },
+    "created_at": "2026-11-18T08:05:00Z"
+  },
+  {
+    "id": "ls-eg-003",
+    "dataset_id": "ds-456",
+    "inputs": {
+      "prompt": "Write a greeting"
+    },
+    "outputs": null,
+    "metadata": {
+      "subject": "open-ended"
+    },
+    "created_at": "2026-11-18T08:10:00Z"
+  }
+]

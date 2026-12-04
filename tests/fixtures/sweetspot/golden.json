@@ -1,0 +1,64 @@
+{
+  "inputs": {
+    "factMusts": [],
+    "limits": {
+      "minCorrectness": 0.85
+    },
+    "metricMusts": [
+      {
+        "metric": "correctness",
+        "min": 0.85,
+        "scope": "scenario_set"
+      }
+    ],
+    "money": {
+      "costPerFailure": 0.4,
+      "costPerViolation": 2.0,
+      "valuePerSuccess": 0.02
+    },
+    "volume": 10000.0
+  },
+  "setups": {
+    "cfg-balanced": {
+      "failureCost": 160.0,
+      "netValue": -88.0,
+      "poorQualityCost": 240.0,
+      "runningCost": 40.0,
+      "totalCost": 280.0,
+      "violationCost": 80.0
+    },
+    "cfg-eco": {
+      "failureCost": 400.0,
+      "netValue": -630.0,
+      "poorQualityCost": 800.0,
+      "runningCost": 10.0,
+      "totalCost": 810.0,
+      "violationCost": 400.0
+    },
+    "cfg-premium": {
+      "failureCost": 40.0,
+      "netValue": -42.0,
+      "poorQualityCost": 40.0,
+      "runningCost": 200.0,
+      "totalCost": 240.0,
+      "violationCost": 0.0
+    },
+    "cfg-twin": {
+      "failureCost": 80.0,
+      "netValue": 16.0,
+      "poorQualityCost": 100.0,
+      "runningCost": 80.0,
+      "totalCost": 180.0,
+      "violationCost": 20.0
+    },
+    "cfg-twin2": {
+      "failureCost": 40.0,
+      "netValue": 16.0,
+      "poorQualityCost": 82.0,
+      "runningCost": 100.0,
+      "totalCost": 182.0,
+      "violationCost": 42.0
+    }
+  },
+  "sweetSpot": "cfg-twin"
+}

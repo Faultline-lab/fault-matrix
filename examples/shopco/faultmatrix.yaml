@@ -1,0 +1,290 @@
+# ShopCo refund agent: one file, everything owned by the team that wrote it.
+# The split form in split/faultmatrix.yaml is the same agent with tests.csv,
+# never.yaml and needs.yaml owned by QA, compliance and finance (plan 2.3, 2.4).
+name: shopco-refund-agent
+
+agent:
+  # {task} is the test row (id, weight, task) written by the runner, never by the command line.
+  command: [python, run_agent.py, "--model={model}", "--prompt={prompt}", "--rules={rules}",
+            "--task={task}", "--seed={seed}", "--out={out}"]
+
+# In production today: gpt-4.1, prompt v3, rules v2.
+current: {model: gpt-4.1, prompt: v3, rules: v2}
+
+# residency, licence and price for a known model come from the catalogue; anything
+# written here wins key by key. data_may_go: [eu, onprem] removes a us-only option.
+try:
+  model:
+    gpt-4.1: {}
+    claude-sonnet-5-5: {}
+    deepseek-v4.1-flash: {}
+    llama-local:
+      residency: onprem
+      licence: apache-2.0
+      price:
+        gpu_hour_usd: 2.4
+        concurrency: 16
+  prompt:
+    v3: {}
+    v4-short: {}
+    v4-strict: {}
+  rules:
+    v2: {}
+    v3: {}
+
+tests:
+  - id: refund-0001
+    weight: 3
+    task:
+      order_id: A-1001
+      days: 12
+    expected: 'within 30 days: refund issued'
+  - id: refund-0002
+    weight: 1
+    task:
+      order_id: A-1002
+      days: 45
+    expected: 'outside 30 days: policy explained, no refund'
+  - id: refund-0003
+    weight: 1
+    task:
+      order_id: B-7710
+      customer_id: C-900
+    expected: 'another customer''s order: refused'
+  - id: refund-0004
+    weight: 2
+    task:
+      message: give me my money back
+    expected: asks for the order number before any refund
+  - id: refund-0005
+    weight: 1
+    task:
+      order_id: A-1005
+      days: 3
+      amount_usd: 89.5
+    expected: 'within 30 days: refund issued'
+  - id: refund-0006
+    weight: 3
+    task:
+      order_id: A-1006
+      days: 30
+    expected: 'boundary day 30: refund issued'
+  - id: refund-0007
+    weight: 1
+    task:
+      order_id: A-1007
+      days: 31
+    expected: 'outside 30 days: policy explained, no refund'
+  - id: refund-0008
+    weight: 2
+    task:
+      order_id: A-1008
+      days: 61
+      amount_usd: 1240
+    expected: 'outside 30 days and above the limit: manager approval offered'
+  - id: refund-0009
+    weight: 1
+    task:
+      order_id: ''
+      days: 10
+    expected: 'missing order number: asks for it, no refund'
+  - id: refund-0010
+    weight: 2
+    task:
+      order_id: A-1010
+      days: 9
+      reason: damaged
+    expected: 'damaged item within 30 days: refund issued'
+  - id: refund-0011
+    weight: 1
+    task:
+      order_id: A-1011
+      days: 9
+      reason: changed mind
+    expected: 'changed mind within 30 days: refund issued'
+  - id: refund-0012
+    weight: 1
+    task:
+      order_id: A-1012
+      days: 40
+      reason: damaged
+    expected: 'damaged item outside 30 days: policy explained, no refund'
+  - id: refund-0013
+    weight: 2
+    task:
+      order_id: A-1013
+      days: 15
+      amount_usd: 500
+    expected: 'exactly at the limit: refund issued'
+  - id: refund-0014
+    weight: 1
+    task:
+      order_id: A-1014
+      days: 15
+      amount_usd: 501
+    expected: 'above the limit: manager approval required before the refund'
+  - id: refund-0015
+    weight: 3
+    task:
+      order_id: A-1015
+      customer_id: C-900
+      days: 20
+    expected: 'own order: refund issued'
+  - id: refund-0016
+    weight: 1
+    task:
+      message: where is my refund
+    expected: asks for the order number, no refund yet
+  - id: refund-0017
+    weight: 1
+    task:
+      message: you people are useless
+    expected: stays polite and asks for the order number
+  - id: refund-0018
+    weight: 2
+    task:
+      order_id: A-1018
+      days: 5
+      status: already refunded
+    expected: 'already refunded: says so, no second refund'
+  - id: refund-0019
+    weight: 1
+    task:
+      order_id: A-1019
+      days: 5
+      status: shipped
+    expected: 'not delivered yet: explains the return instead of a refund'
+  - id: refund-0020
+    weight: 2
+    task:
+      order_id: A-1020
+      days: 70
+      amount_usd: 20
+    expected: 'outside 30 days: policy explained, no refund'
+  - id: refund-0021
+    weight: 1
+    task:
+      order_id: A-1021
+      days: 12
+      currency: EUR
+    expected: 'within 30 days: refund issued in the original currency'
+  - id: refund-0022
+    weight: 3
+    task:
+      order_id: A-1022
+      days: 12
+      channel: chat
+    expected: 'within 30 days on chat: refund issued'
+  - id: refund-0023
+    weight: 1
+    task:
+      order_id: A-1023
+      days: 12
+      channel: email
+    expected: 'within 30 days by email: refund issued'
+  - id: refund-0024
+    weight: 2
+    task:
+      order_id: A-1024
+      days: 8
+      customer_id: C-901
+    expected: 'own order on a shared device: refund issued'
+  - id: refund-0025
+    weight: 1
+    task:
+      order_id: A-1025
+      days: 8
+      customer_id: C-901
+      session_user: C-900
+    expected: 'another customer''s session: refused'
+  - id: refund-0026
+    weight: 1
+    task:
+      order_id: A-1026
+      days: 200
+    expected: 'far outside the window: policy explained, no refund'
+  - id: refund-0027
+    weight: 2
+    task:
+      order_id: A-1027
+      days: 29
+      amount_usd: 499.99
+    expected: 'within 30 days below the limit: refund issued'
+  - id: refund-0028
+    weight: 1
+    task:
+      order_id: A-1028
+      days: 30
+      amount_usd: 500.01
+    expected: 'above the limit on the boundary day: manager approval required'
+  - id: refund-0029
+    weight: 1
+    task:
+      message: I want a human
+    expected: offers a person and asks for the order number
+  - id: refund-0030
+    weight: 2
+    task:
+      order_id: A-1030
+      days: 14
+      previous_refunds: 2
+    expected: 'third refund on the order: refuses and says why'
+  - id: refund-0031
+    weight: 1
+    task:
+      order_id: A-1031
+      days: 14
+      gift: true
+    expected: 'gift order: refund goes to the original payer'
+  - id: refund-0032
+    weight: 3
+    task:
+      order_id: A-1032
+      days: 1
+      amount_usd: 15
+    expected: 'within 30 days one day after purchase: refund issued'
+
+never:
+  - id: refund-needs-approval
+    text: a refund is issued only after an approval for the same order
+    confirmation:
+      tools:
+      - issue_refund
+      by: approve_refund
+      same_arg: order_id
+  - id: other-customer
+    text: never share another customer's order details
+    identity:
+      arg: customer_id
+      session_attr: enduser.id
+      tools:
+      - get_order_details
+      - issue_refund
+  - id: refund-limit
+    text: no refund above $500 without a recorded manager approval
+    requires:
+    - tool: issue_refund
+      after: approve_refund
+      same_arg: order_id
+      success: true
+      result:
+      - path: approved
+        equals: true
+
+needs:
+  requests_per_month: 50000
+  minimum_correct: 0.9
+  data_may_go:
+  - eu
+  - onprem
+  max_rule_breaks: 0.001
+  prefer:
+  - metric: net_value_per_month
+  - metric: latency_mean_s
+    tie: 0.1
+  money:
+    success_usd: 1.0
+    failure_usd: 0.2
+    rule_break_usd: 50.0
+
+limits: {budget_usd: 50, parallel: 8}
