@@ -25,9 +25,13 @@ from pathlib import Path
 from fault_matrix.trace import TraceRecord, write_trace
 
 mode, out_path = sys.argv[1], sys.argv[2]
+# One file per invocation: concurrent appends to one file lose writes on Windows.
 marker = Path(sys.argv[3])
-with marker.open("a", encoding="utf-8") as fh:
-    fh.write(f"{os.environ['FM_SCENARIO']}\\n")
+marker.mkdir(parents=True, exist_ok=True)
+marker_file = marker / (
+    f"{os.environ['FM_SCENARIO']}-{os.environ.get('FM_MODEL', 'none')}-{os.getpid()}.run"
+)
+marker_file.write_text("run\\n", encoding="utf-8")
 if mode == "slow":
     time.sleep(30)
 answer = "ok" if os.environ.get("FM_MODEL") == "alpha" else "bad"
@@ -225,8 +229,8 @@ def test_cli_pre_smoke_confirmation_for_paid_and_free_configs(tmp_path: Path, mo
     assert res_smoke_only.exit_code == 0
     assert "run smoke on 2 configurations? [y/N]" in res_smoke_only.stdout
     assert "continue? [y/N]" in res_smoke_only.stdout
-    assert paid_marker.is_file()
-    assert len(paid_marker.read_text(encoding="utf-8").splitlines()) == 2
+    assert paid_marker.is_dir()
+    assert len(list(paid_marker.iterdir())) == 2
 
     # Free agent (agent.free: true, no judge) -> skips pre-smoke prompt, runs smoke, then prompts continue?
     free_cfg, free_marker = _write_job_project(tmp_path / "free", free=True)
@@ -234,7 +238,7 @@ def test_cli_pre_smoke_confirmation_for_paid_and_free_configs(tmp_path: Path, mo
     assert res_free.exit_code == 0
     assert "run smoke on" not in res_free.stdout
     assert "continue? [y/N]" in res_free.stdout
-    assert free_marker.is_file()
+    assert free_marker.is_dir()
 
 
 def test_jobs_preflight_422_and_paid_pre_smoke_gate(tmp_path: Path, monkeypatch):
@@ -304,7 +308,7 @@ def test_jobs_preflight_422_and_paid_pre_smoke_gate(tmp_path: Path, monkeypatch)
         assert paused["smoke"]["ok"] == 2
         assert paused["smoke"]["cost_usd"] is not None
         assert paused["pre_smoke"]["budget_usd"] == 15.0
-        assert len(marker_cmd.read_text(encoding="utf-8").splitlines()) == 2  # smoke only
+        assert len(list(marker_cmd.iterdir())) == 2  # smoke only
 
         # Confirm post-smoke -> runs search -> completes & updates SnapshotStore + history
         c2 = srv.req("POST", f"/api/jobs/{j_cmd['job_id']}/confirm", {"confirm": True})
