@@ -22,8 +22,7 @@ A virtual environment keeps Fault-Matrix and its dependencies separate from othe
 3. Install the package and its dependencies.
 
 ```powershell
-$repoUrl = "https://example.com/your-team/fault-matrix.git"  # replace with the URL you were given
-git clone $repoUrl fault-matrix
+git clone https://github.com/Faultline-lab/fault-matrix.git
 cd fault-matrix
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -31,7 +30,7 @@ python -m pip install --upgrade pip
 pip install .
 ```
 
-Ask the person who shared Fault-Matrix with you for the repository URL. The fourth line creates `.venv`, the fifth activates it, and the last two install the package into that environment.
+The third line creates `.venv`, the fourth activates it, and the last two install the package into that environment.
 
 `Get-Command fault-matrix` points inside `.venv\Scripts` when activation works. If `py` is missing but `python` works, create the environment with `python -m venv .venv`.
 
