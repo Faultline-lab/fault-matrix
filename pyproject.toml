@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -11,12 +11,12 @@ requires-python = ">=3.11"
 dependencies = [
     "faultgate==0.5.0",
     "ConfigSpace==1.2.2",
-    "pydantic>=2,<3",
-    "typer>=0.29,<1",
-    "psutil>=7,<8",
-    "fastapi>=0.163,<0.164",
-    "uvicorn>=0.54,<0.55",
-    "pyyaml>=6,<7",
+    "pydantic>=2.14.4,<3",
+    "typer>=0.29.3,<1",
+    "psutil>=7.2.2,<8",
+    "fastapi>=0.165.2,<0.166",
+    "uvicorn>=0.56.0,<0.57",
+    "pyyaml>=6.0.4,<7",
 ]
 
 [project.optional-dependencies]
@@ -24,10 +24,10 @@ smac = [
     "smac==2.4.1",
 ]
 inspect = [
-    "inspect_ai==0.3.289",
+    "inspect_ai==0.3.295",
 ]
 dev = [
-    "pytest>=8",
+    "pytest>=9.2.0",
 ]
 
 [project.scripts]
