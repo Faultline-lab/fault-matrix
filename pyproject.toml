@@ -14,7 +14,7 @@ dependencies = [
     "pydantic>=2,<3",
     "typer>=0.29,<1",
     "psutil>=7,<8",
-    "fastapi>=0.163,<0.164",
+    "fastapi>=0.165.2,<0.166",
     "uvicorn>=0.54,<0.55",
     "pyyaml>=6,<7",
 ]
