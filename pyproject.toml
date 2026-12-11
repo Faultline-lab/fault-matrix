@@ -24,7 +24,7 @@ smac = [
     "smac==2.4.1",
 ]
 inspect = [
-    "inspect_ai==0.3.289",
+    "inspect_ai==0.3.295",
 ]
 dev = [
     "pytest>=8",
