@@ -27,7 +27,7 @@ inspect = [
     "inspect_ai==0.3.289",
 ]
 dev = [
-    "pytest>=8",
+    "pytest>=9.2.0",
 ]
 
 [project.scripts]
