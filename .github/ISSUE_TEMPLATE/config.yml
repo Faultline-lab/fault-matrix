@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup and troubleshooting
+    url: https://github.com/Faultline-lab/fault-matrix/blob/main/docs/SETUP.md
+    about: Install Fault-Matrix, run the offline demo, connect a provider, and fix common Windows problems.

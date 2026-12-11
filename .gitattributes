@@ -1,2 +1,5 @@
 * text=auto eol=lf
 web/** text eol=lf
+installer/** linguist-vendored
+src/fault_matrix/web/dist/** linguist-generated
+*.iss linguist-vendored

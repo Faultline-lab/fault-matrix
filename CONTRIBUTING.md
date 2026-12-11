@@ -2,6 +2,8 @@
 
 Fault-Matrix is licensed under the Apache License 2.0. By opening a pull request, you agree that your contribution is licensed under the same terms. See [LICENSE](LICENSE).
 
+All participation follows the [Code of Conduct](CODE_OF_CONDUCT.md); report security problems privately as described in [SECURITY.md](SECURITY.md).
+
 ## Set up the development environment
 
 Follow the [Windows setup guide](docs/SETUP.md) to install Python 3.11 or newer and create a virtual environment. For development, install the package in editable mode with the test extra:
