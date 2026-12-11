@@ -1,4 +1,28 @@
-# Fault-Matrix
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.svg">
+    <img alt="Fault-Matrix" src="docs/images/logo.svg" width="308" height="64">
+  </picture>
+</h1>
+
+<div align="center">
+  <p>Find the cheapest AI setup that still does the job, and how sure it is.</p>
+
+  <p>
+    <a href="https://github.com/Faultline-lab/fault-matrix/actions/workflows/ci.yml"><img src="https://github.com/Faultline-lab/fault-matrix/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-007657" alt="License: Apache-2.0"></a>
+    <a href="#get-started"><img src="https://img.shields.io/badge/Python-3.11%20%7C%203.13-3776AB" alt="Python 3.11 | 3.13"></a>
+    <a href="docs/SETUP.md"><img src="https://img.shields.io/badge/Platform-Windows-0078D4" alt="Platform: Windows"></a>
+  </p>
+
+  <p>
+    <a href="#get-started">Quick start</a> ·
+    <a href="docs/SETUP.md">Setup guide</a> ·
+    <a href="docs/REFERENCE.md">Reference</a> ·
+    <a href="CONTRIBUTING.md">Contributing</a> ·
+    <a href="CHANGELOG.md">Changelog</a>
+  </p>
+</div>
 
 Find the cheapest AI setup that meets your quality and safety rules. Fault-Matrix tests combinations of models, prompts, rule sets, and runtime settings against your tasks, drops weak setups early, and confirms the winner on held-out tests. You get a plain-language answer (`SHIP`, `HOLD`, or `UNDECIDED`) showing what to ship, what it costs each month, and how sure the data is.
 
@@ -124,9 +148,11 @@ Install Fault-Matrix from this repository into a Python 3.11+ virtual environmen
 
 ### 1. Install into a virtual environment
 
-Clone the repository with the URL your team shared, create a clean virtual environment, and install the package from source:
+Clone the repository, create a clean virtual environment, and install the package from source:
 
 ```powershell
+git clone https://github.com/Faultline-lab/fault-matrix.git
+cd fault-matrix
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install .
